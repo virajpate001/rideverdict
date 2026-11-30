@@ -1,0 +1,412 @@
+{
+  "title": "Bike Ownership Cost in India: The Real 5-Year Cost (2026 Guide)",
+  "seoTitle": "Bike Ownership Cost in India: 5-Year Real Cost Guide",
+  "slug": "bike-ownership-cost-india",
+  "excerpt": "The sticker price is only the start. Learn the six costs of owning a bike in India, see a worked 5-year example with every assumption shown, and find out how to cut yours.",
+  "categories": [
+    "best-bikes"
+  ],
+  "tags": [
+    "Bike ownership cost India",
+    "Bike running cost per km",
+    "Bike maintenance cost per year",
+    "Cost of owning a bike",
+    "Bike total cost of ownership"
+  ],
+  "date": "2026-11-28",
+  "updated": "2026-11-28",
+  "author": "RideVerdict Team",
+  "image": {
+    "url": "https://res.cloudinary.com/gwy8xgtr/image/upload/v1796044017/bike-ownership-cost-india_vee5eg.webp",
+    "alt": "Calculating the five-year cost of owning a bike in India"
+  },
+  "featured": true,
+  "draft": false,
+  "content": [
+    {
+      "type": "p",
+      "text": "Most people choose a bike by its price tag and its mileage. But the price you pay at the showroom is only the first bill. Over five years, fuel, servicing, insurance, tyres, chains and the value you lose when you sell the bike often add up to more than the bike cost in the first place."
+    },
+    {
+      "type": "p",
+      "text": "This guide breaks down what owning a bike in India really costs, walks through a worked five-year example with every assumption shown, and then shows you how to run the numbers for the bike you are considering."
+    },
+    {
+      "type": "callout",
+      "text": "**Quick verdict:** Over five years, a bike’s total cost of ownership is usually well above its on-road price. In our illustrative example, a 125cc commuter costs about ₹3.8 per km all-in while a 200cc naked bike costs about ₹6.2 per km. Your own figure will differ, so use the example as a method, not as a price list. Plug in your own petrol price, mileage and distance with our [fuel cost calculator](/fuel-cost-calculator/)."
+    },
+    {
+      "type": "p",
+      "text": "**Important:** every rupee figure in the worked example below is an assumption we chose to make the maths clear. They are not measurements or quotes. Replace them with your own."
+    },
+    {
+      "type": "h2",
+      "text": "The Six Costs People Forget"
+    },
+    {
+      "type": "h3",
+      "text": "1. Fuel"
+    },
+    {
+      "type": "p",
+      "text": "Fuel is usually the biggest running cost. The formula is simple: cost per km = petrol price per litre ÷ mileage in km per litre. A bike returning 40 kmpl at ₹100 a litre costs ₹2.50 for every kilometre, and a bike returning 55 kmpl costs about ₹1.82."
+    },
+    {
+      "type": "p",
+      "text": "Claimed (ARAI) mileage is usually higher than what you get in traffic, so work from your own tank-to-tank numbers. E20 petrol can also trim mileage slightly; see [what E20 petrol means for your bike](/what-is-e20-petrol/)."
+    },
+    {
+      "type": "h3",
+      "text": "2. Routine servicing"
+    },
+    {
+      "type": "p",
+      "text": "Regular servicing covers engine oil, filters, brake and chain checks and labour. Larger, more powerful bikes usually have costlier services. Follow the interval in your owner’s manual, because skipped services can cost far more later and may affect your warranty. Estimate yours with our [maintenance cost calculator](/bike-maintenance-cost-calculator/)."
+    },
+    {
+      "type": "h3",
+      "text": "3. Insurance"
+    },
+    {
+      "type": "p",
+      "text": "A new bike’s on-road price normally includes the first year’s insurance. After that you pay a renewal every year, and a lapse can leave you paying out of pocket for damage or liability. Premiums depend on the bike, its declared value, your city and whether you choose comprehensive cover. Compare quotes at renewal and keep your No Claim Bonus by avoiding small claims."
+    },
+    {
+      "type": "h3",
+      "text": "4. Tyres, chain and wear parts"
+    },
+    {
+      "type": "p",
+      "text": "Tyres, the chain and sprocket set, brake pads, the battery, cables and bulbs all wear out. Powerful bikes wear tyres and chains faster and use more expensive parts. These costs arrive in lumps, so budget for them as a monthly amount rather than being surprised at the workshop."
+    },
+    {
+      "type": "h3",
+      "text": "5. Parking, tolls, challans and accessories"
+    },
+    {
+      "type": "p",
+      "text": "Parking fees, toll charges, PUC certificates and the odd traffic fine are small each time but can add up, especially in big cities. Add the one-time cost of a good helmet, gloves and a riding jacket too. We have left these out of the worked example because they depend so much on where and how you ride."
+    },
+    {
+      "type": "h3",
+      "text": "6. Depreciation and resale"
+    },
+    {
+      "type": "p",
+      "text": "Depreciation is the value you lose between buying and selling. It is not a cash payment each month, but it is real money: if you buy at ₹1 lakh and sell at ₹40,000, the bike cost you ₹60,000 in lost value. Resale value depends on the brand, condition, kilometres, service history and demand, so it can vary a lot."
+    },
+    {
+      "type": "h3",
+      "text": "Plus: financing interest"
+    },
+    {
+      "type": "p",
+      "text": "If you take a loan, interest is an extra cost on top of everything above. We show it separately below so you can see its size. Use our [bike EMI calculator](/bike-emi-calculator/) with the actual rate you are offered."
+    },
+    {
+      "type": "h2",
+      "text": "Fuel Cost Per Km at a Glance"
+    },
+    {
+      "type": "p",
+      "text": "This table uses a round assumed petrol price of ₹100 per litre purely for arithmetic. Check your city’s current price and recalculate. The mileage ranges are rough ballparks that vary widely by bike, rider and traffic, not test results."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Typical real-world mileage",
+        "Fuel cost per km at ₹100/litre",
+        "Fuel cost per 1,000 km"
+      ],
+      "rows": [
+        [
+          "60 kmpl",
+          "₹1.67",
+          "₹1,667"
+        ],
+        [
+          "50 kmpl",
+          "₹2.00",
+          "₹2,000"
+        ],
+        [
+          "40 kmpl",
+          "₹2.50",
+          "₹2,500"
+        ],
+        [
+          "30 kmpl",
+          "₹3.33",
+          "₹3,333"
+        ],
+        [
+          "25 kmpl",
+          "₹4.00",
+          "₹4,000"
+        ],
+        [
+          "20 kmpl",
+          "₹5.00",
+          "₹5,000"
+        ]
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Roughly 45–60 kmpl: many 100–125cc commuters",
+        "Roughly 35–50 kmpl: many 150–160cc bikes",
+        "Roughly 25–40 kmpl: many 200–400cc bikes",
+        "Below 25 kmpl: many big-capacity bikes"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Worked Example: A 125cc Commuter vs a 200cc Naked Bike"
+    },
+    {
+      "type": "p",
+      "text": "To show the method, we compare two **hypothetical** bikes over five years and 50,000 km (10,000 km a year, about 27 km a day). They are not real models."
+    },
+    {
+      "type": "h3",
+      "text": "Assumptions"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Assumption",
+        "Bike A (125cc commuter)",
+        "Bike B (200cc naked)"
+      ],
+      "rows": [
+        [
+          "On-road price at purchase (incl. first-year insurance)",
+          "₹1,05,000",
+          "₹1,90,000"
+        ],
+        [
+          "Real-world mileage",
+          "55 kmpl",
+          "40 kmpl"
+        ],
+        [
+          "Petrol price",
+          "₹100 per litre",
+          "₹100 per litre"
+        ],
+        [
+          "Routine servicing per year",
+          "₹2,500",
+          "₹4,500"
+        ],
+        [
+          "Wear parts over 5 years (tyres, chain set, pads, battery, misc.)",
+          "₹15,000",
+          "₹26,000"
+        ],
+        [
+          "Insurance renewal per year (years 2–5)",
+          "₹2,000",
+          "₹3,500"
+        ],
+        [
+          "Resale value after 5 years",
+          "40% of on-road price",
+          "35% of on-road price"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Five-year result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cost over 5 years",
+        "Bike A",
+        "Bike B"
+      ],
+      "rows": [
+        [
+          "On-road price",
+          "₹1,05,000",
+          "₹1,90,000"
+        ],
+        [
+          "Fuel",
+          "₹90,909",
+          "₹1,25,000"
+        ],
+        [
+          "Servicing (5 years)",
+          "₹12,500",
+          "₹22,500"
+        ],
+        [
+          "Wear parts",
+          "₹15,000",
+          "₹26,000"
+        ],
+        [
+          "Insurance renewals (4 years)",
+          "₹8,000",
+          "₹14,000"
+        ],
+        [
+          "Less: resale value",
+          "−₹42,000",
+          "−₹66,500"
+        ],
+        [
+          "Total cost of ownership",
+          "₹1,89,409",
+          "₹3,11,000"
+        ],
+        [
+          "Running cost per km (excluding purchase and resale)",
+          "₹2.53",
+          "₹3.75"
+        ],
+        [
+          "All-in cost per km",
+          "₹3.79",
+          "₹6.22"
+        ],
+        [
+          "All-in cost per month (60 months)",
+          "About ₹3,157",
+          "About ₹5,183"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "**What the example shows:** Bike B costs about ₹1.2 lakh more over five years, or roughly ₹2,000 a month. Only part of that is the higher purchase price. The rest comes from more fuel, costlier servicing and wear parts, and a bigger loss in value."
+    },
+    {
+      "type": "h3",
+      "text": "If you take a loan"
+    },
+    {
+      "type": "p",
+      "text": "Suppose you borrow ₹80,000 for Bike A and ₹1,50,000 for Bike B at an assumed 11% a year for 3 years. The EMI would be roughly ₹2,619 and ₹4,911, and total interest roughly ₹14,300 and ₹26,800. The rate is an assumption, not an offer, so check real quotes and run your numbers in the [bike EMI calculator](/bike-emi-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "How to Work Out Your Own Cost"
+    },
+    {
+      "type": "p",
+      "text": "Follow these steps for any bike you are considering:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Write down the on-road price from a dealer quote, not the ex-showroom price.",
+        "Estimate your yearly distance. Multiply your daily commute by the days you ride, then add weekend trips.",
+        "Calculate fuel: yearly km ÷ mileage × your petrol price.",
+        "Find the service schedule and typical service cost from the owner’s manual and your local dealer or mechanic.",
+        "Add wear parts and a yearly insurance renewal quote.",
+        "Estimate the resale value by checking what similar 4–5-year-old bikes of that brand sell for in your city.",
+        "Add loan interest if you are financing, then divide the total by months or kilometres."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Our [fuel cost calculator](/fuel-cost-calculator/), [maintenance cost calculator](/bike-maintenance-cost-calculator/) and [bike EMI calculator](/bike-emi-calculator/) handle the arithmetic for each part."
+    },
+    {
+      "type": "h2",
+      "text": "How Different Bikes Compare in Practice"
+    },
+    {
+      "type": "p",
+      "text": "A few patterns hold across most bikes, though exact numbers vary:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Bigger engines cost more to run.** Fuel, tyres, chains and servicing usually rise with capacity and power.",
+        "**Premium brands can cost more to maintain.** Parts and labour often cost more, and service centres may be fewer; see our [Kawasaki price list](/2026-kawasaki-bikes-price-list-india/) for the kind of bikes where this matters.",
+        "**Sporty bikes tend to be thirstier** if you ride them hard, because mileage drops sharply.",
+        "**A cheaper bike is not always the cheapest to own.** A low price can be offset by poor mileage or weak resale."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "To see this in action, compare the price gap and running costs in our [KTM Duke 390 vs Duke 250 guide](/ktm-duke-390-vs-duke-250-which-one-should-you-buy/) or look at the claimed vs reported mileage in the [Yamaha MT-15 guide](/yamaha-mt15-2026-review/). If you are weighing an adventure bike, see the [TVS Apache RTX 300](/tvs-apache-rtx-300-review-2026/), whose weight and 12.5-litre tank affect both touring range and costs."
+    },
+    {
+      "type": "h2",
+      "text": "12 Ways to Reduce Your Ownership Cost"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Buy the smallest bike that comfortably does your daily job; extra power you do not use is extra cost.",
+        "Compare total cost of ownership, not just the price tag, before you decide.",
+        "Keep tyres at the pressure recommended in the manual; wrong pressure wastes fuel and wears tyres.",
+        "Clean and lubricate the chain regularly; a neglected chain wears out sooner and hurts mileage.",
+        "Service on schedule and keep the records; it protects the warranty and helps resale value.",
+        "Ride smoothly: steady throttle and early braking usually improve mileage.",
+        "Use the grade of engine oil your manual specifies and avoid cheap unbranded oil.",
+        "Compare insurance quotes at renewal, and avoid small claims to protect your No Claim Bonus.",
+        "Use your bike’s mileage record to spot problems early; a sudden drop can signal a fault.",
+        "Be careful with accessories and modifications; they add cost, can change insurance and warranty terms, and may reduce resale appeal.",
+        "Keep the bike in good cosmetic and mechanical condition; it directly affects resale price.",
+        "If you finance, choose the shortest tenure you can afford and check for foreclosure and processing charges."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What About Electric Scooters and Bikes?"
+    },
+    {
+      "type": "p",
+      "text": "Electric two-wheelers can have a lower cost per km because electricity is generally cheaper than petrol per km, and servicing is simpler. But the purchase price, battery warranty terms, charging access and resale value need careful checking before you assume they are cheaper. The same method applies: add up purchase, energy, servicing, insurance, battery risk and resale, then divide by your kilometres."
+    },
+    {
+      "type": "h2",
+      "text": "Final Verdict"
+    },
+    {
+      "type": "p",
+      "text": "Before you buy any bike, estimate what it will cost to own, not just to buy. Pick a few shortlisted models, plug in your actual daily distance, local petrol price and quotes from dealers and insurers, and compare the all-in cost per month and per kilometre. The bike that looks cheapest in the showroom is often not the cheapest on the road."
+    },
+    {
+      "type": "p",
+      "text": "Next steps: start with the [fuel cost calculator](/fuel-cost-calculator/), then check service costs in the [maintenance cost calculator](/bike-maintenance-cost-calculator/), and finally the monthly payment in the [bike EMI calculator](/bike-emi-calculator/). If you are still choosing, see what is coming in our [upcoming bikes guide](/upcoming-bikes-in-india-2026/)."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "How much does it cost to own a bike in India per month?",
+          "a": "It depends on the bike, how far you ride, fuel prices and whether you finance it. In our illustrative example the all-in cost was roughly ₹3,200 a month for a 125cc commuter and ₹5,200 a month for a 200cc naked bike over five years. Use your own numbers to get a real figure."
+        },
+        {
+          "q": "How do I calculate a bike’s running cost per km?",
+          "a": "Divide the petrol price per litre by the bike’s real-world mileage to get fuel cost per km. Then add servicing, insurance, tyres and other wear costs divided by your kilometres to get the full running cost per km."
+        },
+        {
+          "q": "What is the yearly maintenance cost of a bike?",
+          "a": "Routine servicing for commuter bikes is usually a few thousand rupees a year, and larger or premium bikes cost more. Wear parts such as tyres and chains add lumpy costs every few years. Get quotes from your dealer or a trusted mechanic, and use our maintenance cost calculator."
+        },
+        {
+          "q": "Is a 125cc bike really cheaper to own than a 200cc bike?",
+          "a": "Usually yes, because it typically costs less to buy, uses less fuel and has cheaper parts. But the exact gap depends on your mileage, riding style, the models compared and resale value."
+        },
+        {
+          "q": "Does depreciation count as a real cost of owning a bike?",
+          "a": "Yes. It is not a monthly payment, but it is money you lose when you sell the bike for less than you paid. Include it when comparing total cost of ownership."
+        },
+        {
+          "q": "Are electric scooters cheaper to run than petrol bikes?",
+          "a": "They often cost less per km in energy and servicing, but you should compare the purchase price, battery warranty, charging access and resale value as well. Run a full cost-of-ownership comparison for the specific models you are considering."
+        }
+      ]
+    }
+  ]
+}
