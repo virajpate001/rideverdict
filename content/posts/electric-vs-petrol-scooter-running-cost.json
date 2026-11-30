@@ -1,0 +1,436 @@
+{
+  "title": "Petrol vs Electric Scooter Running Cost in India: Real Math (2026)",
+  "seoTitle": "Petrol vs Electric Scooter Running Cost in India: Real Math",
+  "slug": "electric-vs-petrol-scooter-running-cost",
+  "excerpt": "An electric scooter costs far less per km to run, but is it cheaper to own? A worked 5-year example with every assumption shown, plus battery, charging and resale risks.",
+  "categories": [
+    "electric-bikes"
+  ],
+  "tags": [
+    "Electric scooter vs petrol scooter",
+    "EV running cost India",
+    "Electric scooter cost per km",
+    "Electric scooter battery replacement cost",
+    "Electric scooter charging cost"
+  ],
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "author": "RideVerdict Team",
+  "image": {
+    "url": "https://res.cloudinary.com/gwy8xgtr/image/upload/v1796045166/electric-vs-petrol-scooter-running-cost_ytey3p.webp",
+    "alt": "Petrol scooter and electric scooter side by side for a running cost comparison"
+  },
+  "featured": false,
+  "draft": true,
+  "content": [
+    {
+      "type": "p",
+      "text": "Electric scooters are cheap to run, and almost everyone knows it. What fewer buyers work out is how much cheaper, and what the savings depend on. The honest answer is that the running cost per kilometre is dramatically lower for an electric scooter, but the total cost of owning one depends on the purchase price, how far you ride, your electricity tariff, the battery warranty and what the scooter is worth when you sell it."
+    },
+    {
+      "type": "p",
+      "text": "This guide does the maths with every assumption shown, so you can replace our numbers with yours."
+    },
+    {
+      "type": "callout",
+      "text": "**Quick verdict:** In our illustrative example, a petrol scooter costs about ₹4.0 per km to own over five years, while a comparable electric scooter costs about ₹2.5 per km, or about ₹3.3 if you have to buy a replacement battery. The electric scooter wins clearly if you ride a lot and can charge at home. It wins by much less if you ride only a few kilometres a day, rely on public charging or are unsure about battery life. Run your own numbers with our [fuel cost calculator](/fuel-cost-calculator/) for the petrol side."
+    },
+    {
+      "type": "p",
+      "text": "**Important:** all rupee figures below are assumptions chosen to make the maths clear. They are not quotes, measurements or the prices of any real model. Replace them with your own petrol price, electricity tariff and dealer quotes."
+    },
+    {
+      "type": "h2",
+      "text": "Running Cost Per Km: The Simple Part"
+    },
+    {
+      "type": "h3",
+      "text": "Petrol scooter"
+    },
+    {
+      "type": "p",
+      "text": "Cost per km = petrol price per litre ÷ real-world mileage. At an assumed ₹100 per litre and 45 kmpl, a petrol scooter costs about ₹2.22 for every kilometre."
+    },
+    {
+      "type": "h3",
+      "text": "Electric scooter"
+    },
+    {
+      "type": "p",
+      "text": "Cost per km = electricity consumed per km × your tariff per unit (kWh). Real-world consumption includes losses while charging, so it is higher than the battery’s rated figure. We assume about 3.5 kWh per 100 km drawn from the wall socket. At an assumed ₹8 per unit, that is about ₹0.28 per km."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Assumption",
+        "Petrol scooter",
+        "Electric scooter"
+      ],
+      "rows": [
+        [
+          "Energy price",
+          "₹100 per litre",
+          "₹8 per unit (home)"
+        ],
+        [
+          "Real-world efficiency",
+          "45 kmpl",
+          "About 3.5 kWh per 100 km"
+        ],
+        [
+          "Energy cost per km",
+          "About ₹2.22",
+          "About ₹0.28"
+        ],
+        [
+          "Energy cost per 1,000 km",
+          "About ₹2,222",
+          "About ₹280"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "So on energy alone, the electric scooter is roughly eight times cheaper to run at these assumptions. Check your own electricity tariff and slab, because home tariffs differ a lot between states and with usage."
+    },
+    {
+      "type": "h3",
+      "text": "How much your electricity price matters"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Electricity price per unit",
+        "Energy cost per km (3.5 kWh per 100 km)"
+      ],
+      "rows": [
+        [
+          "₹6",
+          "₹0.21"
+        ],
+        [
+          "₹8",
+          "₹0.28"
+        ],
+        [
+          "₹10",
+          "₹0.35"
+        ],
+        [
+          "₹12",
+          "₹0.42"
+        ],
+        [
+          "₹18 (assumed public charger)",
+          "₹0.63"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Even at an assumed public-charging price of ₹18 per unit, the electric scooter’s energy cost per km stays well below petrol. Public charging prices vary widely, though, so check the app of the network you would actually use."
+    },
+    {
+      "type": "h2",
+      "text": "The Rest of the Cost: Servicing, Insurance and Wear"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Servicing:** electric scooters have no engine oil, spark plugs or air filters, so routine servicing is typically simpler and cheaper, although you still need brake, tyre, suspension and software checks.",
+        "**Insurance:** premiums are based on the vehicle’s declared value, so a costlier electric scooter can cost more to insure each year.",
+        "**Wear parts:** tyres and brakes wear on both types. Electric scooters often use regenerative braking, which can reduce brake wear, but tyre wear can be similar or higher on heavier models.",
+        "**Battery:** this is the big unknown. A battery loses capacity over time, and replacing it out of warranty can be expensive."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Worked Example: 5 Years, 50,000 km"
+    },
+    {
+      "type": "p",
+      "text": "We compare two **hypothetical** scooters over five years at 10,000 km a year (about 27 km a day), 50,000 km in total. They are not real models."
+    },
+    {
+      "type": "h3",
+      "text": "Assumptions"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Assumption",
+        "Petrol scooter",
+        "Electric scooter"
+      ],
+      "rows": [
+        [
+          "On-road price at purchase (incl. first-year insurance)",
+          "₹1,00,000",
+          "₹1,25,000"
+        ],
+        [
+          "Energy cost",
+          "₹100/litre at 45 kmpl",
+          "₹8/unit at 3.5 kWh per 100 km"
+        ],
+        [
+          "Routine servicing per year",
+          "₹2,000",
+          "₹1,000"
+        ],
+        [
+          "Wear parts over 5 years (tyres, brakes, belts or similar)",
+          "₹12,000",
+          "₹9,000"
+        ],
+        [
+          "Insurance renewal per year (years 2–5)",
+          "₹1,800",
+          "₹2,200"
+        ],
+        [
+          "Resale value after 5 years",
+          "40% of on-road price",
+          "30% of on-road price (lower, because of battery uncertainty)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "We assume the electric scooter’s price is ₹25,000 higher before any incentives. Central and state incentives and rules change, so check the current position before you buy; we have not assumed any."
+    },
+    {
+      "type": "h3",
+      "text": "Five-year result"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cost over 5 years",
+        "Petrol scooter",
+        "Electric scooter (home charging)"
+      ],
+      "rows": [
+        [
+          "On-road price",
+          "₹1,00,000",
+          "₹1,25,000"
+        ],
+        [
+          "Energy",
+          "₹1,11,111",
+          "₹14,000"
+        ],
+        [
+          "Servicing (5 years)",
+          "₹10,000",
+          "₹5,000"
+        ],
+        [
+          "Wear parts",
+          "₹12,000",
+          "₹9,000"
+        ],
+        [
+          "Insurance renewals (4 years)",
+          "₹7,200",
+          "₹8,800"
+        ],
+        [
+          "Less: resale value",
+          "−₹40,000",
+          "−₹37,500"
+        ],
+        [
+          "Total cost of ownership",
+          "₹2,00,311",
+          "₹1,24,300"
+        ],
+        [
+          "All-in cost per km",
+          "₹4.01",
+          "₹2.49"
+        ],
+        [
+          "All-in cost per month (60 months)",
+          "About ₹3,339",
+          "About ₹2,072"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "**What this shows:** at these assumptions the electric scooter saves roughly ₹76,000 over five years, even though it costs more to buy. Almost all of the saving comes from energy."
+    },
+    {
+      "type": "h3",
+      "text": "What if things go less well?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Scenario for the electric scooter",
+        "5-year total",
+        "All-in cost per km"
+      ],
+      "rows": [
+        [
+          "Home charging only (base case)",
+          "₹1,24,300",
+          "₹2.49"
+        ],
+        [
+          "30% of charging done at public chargers at ₹18/unit",
+          "₹1,29,550",
+          "₹2.59"
+        ],
+        [
+          "Base case plus one replacement battery at an assumed ₹40,000",
+          "₹1,64,300",
+          "₹3.29"
+        ],
+        [
+          "Petrol scooter, for comparison",
+          "₹2,00,311",
+          "₹4.01"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Even with a replacement battery, the electric scooter is still cheaper in this example, but the lead shrinks by half. Battery prices, warranty terms and how the battery is used vary a lot, so read the warranty carefully."
+    },
+    {
+      "type": "h2",
+      "text": "When Does the Higher Price Pay Back?"
+    },
+    {
+      "type": "p",
+      "text": "The extra purchase price is recovered through lower running costs, so the more you ride, the faster you get your money back. Using the example above (a ₹25,000 higher price, plus about ₹1.94 per km saved on energy and about ₹1,000 a year saved on servicing, and ignoring resale and battery effects):"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Distance per year",
+        "Approx. saving per year",
+        "Approx. time to recover the ₹25,000 extra"
+      ],
+      "rows": [
+        [
+          "3,000 km (about 8 km a day)",
+          "About ₹6,800",
+          "About 3.7 years"
+        ],
+        [
+          "6,000 km (about 16 km a day)",
+          "About ₹12,700",
+          "About 2.0 years"
+        ],
+        [
+          "10,000 km (about 27 km a day)",
+          "About ₹20,400",
+          "About 1.2 years"
+        ],
+        [
+          "15,000 km (about 41 km a day)",
+          "About ₹30,100",
+          "About 10 months"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you ride very little, an electric scooter can take years to repay the price gap, and a second-hand or cheaper petrol scooter may be the better value. If you commute daily, the payback is quick."
+    },
+    {
+      "type": "h2",
+      "text": "Questions to Ask Before You Buy an Electric Scooter"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Can you charge at home or at work?** Apartment parking, society rules and socket access matter more than any spec. If you cannot charge at your parking spot, your running costs rise and daily life becomes harder.",
+        "**What is the real range?** Claimed range is usually measured under ideal conditions. Real range is often noticeably lower at higher speeds, with a pillion, on hilly roads and in hot weather. Check owner reports for the exact model and leave a comfortable buffer.",
+        "**What does the battery warranty actually say?** Look at the number of years, any kilometre limit, what counts as a defect and whether capacity loss is covered. Ask what a replacement pack costs.",
+        "**Is there a service centre near you?** Software and electrical issues need trained technicians. Check the nearest authorised centre and how long repairs take.",
+        "**What are the insurance and incentive terms?** Premiums, available incentives and registration rules change. Confirm them for your state before you pay.",
+        "**What will it be worth later?** Resale values for electric scooters are still less predictable than for petrol scooters. Treat any resale assumption as uncertain."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When a Petrol Scooter Still Makes Sense"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "You cannot charge reliably where you park.",
+        "You ride very little, so the higher purchase price takes years to recover.",
+        "You regularly make long trips beyond what a single charge safely covers.",
+        "You want the cheapest possible purchase price, for example a good used petrol scooter.",
+        "There is no trusted electric service centre near you."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If petrol still makes sense for you, the fuel cost depends on the fuel itself too; see [what E20 petrol means for your mileage](/what-is-e20-petrol/)."
+    },
+    {
+      "type": "h2",
+      "text": "How to Run Your Own Comparison"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Get on-road price quotes for both scooters from dealers, and note any incentive you are actually eligible for.",
+        "Estimate your yearly distance.",
+        "Petrol: yearly km ÷ real mileage × petrol price. Use our [fuel cost calculator](/fuel-cost-calculator/).",
+        "Electric: yearly km × kWh per km × your tariff, with a share at public-charging prices if relevant.",
+        "Add servicing, wear parts and insurance renewals for both; our [maintenance cost calculator](/bike-maintenance-cost-calculator/) helps with the petrol side.",
+        "Estimate resale value cautiously, and add a battery replacement scenario for the electric scooter.",
+        "If you are financing, compare the EMI with our [bike EMI calculator](/bike-emi-calculator/)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For the full method of adding up the costs of owning any two-wheeler, read our guide to [bike ownership cost in India](/bike-ownership-cost-india/). If you are also curious about where electric motorcycles are heading, our [upcoming bikes guide](/upcoming-bikes-in-india-2026/) covers the Royal Enfield Flying Flea S6."
+    },
+    {
+      "type": "h2",
+      "text": "Final Verdict"
+    },
+    {
+      "type": "p",
+      "text": "An electric scooter’s lower running cost is real and large, and for a daily commuter with home charging it usually outweighs a higher purchase price. The risks are not in the electricity bill but in the battery warranty, charging access, service support and resale value. Compare total cost of ownership for the specific models you are considering, use your own tariff and distance, and test the worst case before deciding."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is an electric scooter cheaper to run than a petrol scooter in India?",
+          "a": "Per kilometre, yes. In our illustrative example, home-charged electricity cost about ₹0.28 per km against about ₹2.22 per km for petrol. Total cost of ownership also depends on purchase price, battery life and resale value."
+        },
+        {
+          "q": "How much does it cost to charge an electric scooter?",
+          "a": "It depends on the battery size and your electricity tariff. As a rule of thumb, multiply the battery capacity in kWh by your price per unit, then adjust for charging losses. Public chargers usually cost more than home charging."
+        },
+        {
+          "q": "How much does an electric scooter battery replacement cost?",
+          "a": "It varies by model and battery size, and prices change, so we do not quote a figure. Ask the dealer for the current replacement price and check what the battery warranty covers before you buy."
+        },
+        {
+          "q": "How many years does it take to recover an electric scooter’s higher price?",
+          "a": "In our example with a ₹25,000 higher price, about 1.2 years at 10,000 km a year and about 3.7 years at 3,000 km a year. Your figure depends on your actual price gap, distance and tariff."
+        },
+        {
+          "q": "Do electric scooters have lower service costs?",
+          "a": "Usually, because there is no engine oil or spark plug to replace, but you still need tyre, brake, suspension and software checks, and repairs to electrical parts can be costly."
+        },
+        {
+          "q": "Should I buy an electric scooter if I cannot charge at home?",
+          "a": "Think carefully. Public charging can still be cheaper than petrol per km, but convenience, charger availability and charging time may make daily use harder. Make sure you have a reliable charging plan before buying."
+        }
+      ]
+    }
+  ]
+}
