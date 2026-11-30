@@ -5,6 +5,7 @@ import Arrow from "@/components/Arrow";
 import { getAllPosts, getPostsByCategory, categories } from "@/lib/posts";
 import { cld } from "@/lib/utils";
 import site from "@/content/site.json";
+import JsonLd from '@/components/JsonLd';
 
 export const metadata = { alternates: { canonical: "/" } };
 
@@ -30,6 +31,14 @@ const tools = [
 ];
 
 export default function Home() {
+
+  <JsonLd data={[
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url, inLanguage: 'en-IN',
+    potentialAction: { '@type': 'SearchAction', target: `${site.url}/search/?q={search_term_string}`, 'query-input': 'required name=search_term_string' } },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: site.url,
+    logo: `${site.url}/logo-512.png`, email: site.email },
+]} />
+
   const posts = getAllPosts();
   const [lead, ...rest] = posts;
   const side = rest.slice(0, 2);

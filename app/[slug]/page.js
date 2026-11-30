@@ -104,12 +104,12 @@ export default async function PostPage({ params }) {
               <Link href="/">Home</Link> /{" "}
               <Link href={`/category/${post.category}/`}>{cat?.name}</Link>
             </p>
-           <h1 className="display intro-lines">
+            <h1 className="display intro-lines">
               <span className="line">
                 <span>{post.title}</span>
               </span>
             </h1>
-            <div  className="article-meta intro" style={{ '--d': '.2s' }}>
+            <div className="article-meta intro" style={{ "--d": ".2s" }}>
               <span>By {post.author}</span>
               <span>{formatDate(post.date)}</span>
               {post.updated && post.updated !== post.date && (
@@ -118,7 +118,7 @@ export default async function PostPage({ params }) {
               <span>{post.readingTime} min read</span>
             </div>
 
-            <div className="cat-pills" style={{ '--d': '.2s' }}>
+            <div className="cat-pills" style={{ "--d": ".2s" }}>
               {cats.map((c) => (
                 <Link key={c.slug} href={`/category/${c.slug}/`}>
                   {c.name}
@@ -140,6 +140,14 @@ export default async function PostPage({ params }) {
           <div className="article-layout pad-b">
             <div className="prose">
               <BlockRenderer blocks={post.content} />
+              <aside className="callout">
+                <strong>Plan the numbers:</strong>{" "}
+                <Link href="/bike-emi-calculator/">EMI calculator</Link> ·{" "}
+                <Link href="/fuel-cost-calculator/">fuel cost</Link> ·{" "}
+                <Link href="/bike-maintenance-cost-calculator/">
+                  maintenance cost
+                </Link>
+              </aside>
             </div>
             {headings.length > 2 && (
               <aside className="toc" aria-label="Table of contents">
