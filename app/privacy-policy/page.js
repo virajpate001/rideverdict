@@ -145,7 +145,7 @@ export default function privacy() {
       </p>
       <p>
         <strong>Email:</strong>{" "}
-        <a href="mailto:hello@rideverdict.in">info@rideverdict.in</a>
+        <a href="mailto:info@rideverdict.in">info@rideverdict.in</a>
       </p>
       <p>
         <strong>Website:</strong>{" "}

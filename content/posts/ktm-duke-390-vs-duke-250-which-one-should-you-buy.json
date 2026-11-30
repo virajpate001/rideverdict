@@ -2,11 +2,17 @@
   "title": "KTM Duke 390 vs Duke 250: Which One Should You Buy?",
   "seoTitle": "KTM Duke 390 vs Duke 250 Review: Which One Should You Buy?",
   "slug": "ktm-duke-390-vs-duke-250-which-one-should-you-buy",
-  "excerpt": "Compare KTM Duke 390 vs Duke 250 in terms of performance, mileage, features, comfort, price, and value for money to find the perfect KTM.",
+  "excerpt": "Compare the KTM 250 Duke with the 390 Duke range on performance, mileage, features, comfort and 2026 prices, including the new 350cc 390 Duke, to find the right KTM for you.",
   "category": "bike-comparisons",
-  "tags": ["Duke 250 mileage", "Duke 250 price India", "Duke 250 review", "Duke 390 mileage", "Duke 390 price India"],
+  "tags": [
+    "Duke 250 mileage",
+    "Duke 250 price India",
+    "Duke 250 review",
+    "Duke 390 mileage",
+    "Duke 390 price India"
+  ],
   "date": "2026-11-23",
-  "updated": "2026-11-23",
+  "updated": "2026-11-28",
   "author": "RideVerdict Team",
   "image": {
     "url": "https://res.cloudinary.com/gwy8xgtr/image/upload/f_auto,q_auto,w_1400/v1795439225/ktm-duke-390-vs-duke-250_dhimyl.webp",
@@ -17,11 +23,11 @@
   "content": [
     {
       "type": "p",
-      "text": "KTM Duke 390 vs KTM Duke 250 Comparison A big dilemma for bike lovers in India is to choose between KTM Duke 390 and KTM Duke 250. Both motorcycles share aggressive styling, premium hardware and KTM’s famous streetfighter DNA but they cater for different types of rider."
+      "text": "Choosing between the KTM 390 Duke and the KTM 250 Duke is a big dilemma for bike lovers in India. Both motorcycles share aggressive styling, premium hardware and KTM’s streetfighter DNA, but they suit different riders."
     },
     {
       "type": "p",
-      "text": "The Duke 250 is a good all-round, affordable package, while the Duke 390 is designed for riders who want thrilling acceleration and top-end electronics."
+      "text": "The Duke 250 is a good all-round, affordable package, while the 399cc 390 Duke is designed for riders who want stronger acceleration and top-end electronics."
     },
     {
       "type": "p",
@@ -29,7 +35,15 @@
     },
     {
       "type": "callout",
-      "text": "**Quick verdict:** The Duke 390 is the better motorcycle, but the Duke 250 is the smarter buy for most riders. Pick the 390 if you ride highways often and want maximum performance and electronics; pick the 250 if you mostly ride in the city, want lower running costs, and prefer to save roughly ₹65,000 or more."
+      "text": "**2026 update, please read:** In April 2026 KTM added a 350cc version of the 390 Duke at ₹2.77 lakh (ex-showroom, Delhi) to take advantage of the lower 18% GST slab, and the 399cc model continues as the 390 Duke R at ₹3.39 lakh. The 46 PS and 39 Nm figures in this article belong to the 399cc engine, so “Duke 390” below means the 399cc bike. Check KTM India for the 350cc model’s power and torque before you compare. The 250 Duke was listed at about ₹2.21 lakh in mid-2026."
+    },
+    {
+      "type": "p",
+      "text": "**How we compared:** this guide uses manufacturer specifications and published road-test information. Mileage and top-speed numbers are indicative ranges, not our own test results."
+    },
+    {
+      "type": "callout",
+      "text": "**Quick verdict:** On paper, the 399cc 390 Duke is the stronger motorcycle, but the 250 Duke is the smarter buy for most riders. Pick the 390 if you ride highways often and want maximum performance and electronics; pick the 250 if you mostly ride in the city, want lower running costs, and prefer to save roughly ₹56,000 against the 350cc 390 Duke or about ₹1.18 lakh against the 390 Duke R."
     },
     {
       "type": "p",
@@ -45,16 +59,52 @@
     },
     {
       "type": "table",
-      "headers": ["Specification", "Duke 250", "Duke 390"],
+      "headers": [
+        "Specification",
+        "Duke 250",
+        "Duke 390 (399cc)"
+      ],
       "rows": [
-        ["Engine", "249cc", "399cc"],
-        ["Power", "31 PS", "46 PS"],
-        ["Torque", "25 Nm", "39 Nm"],
-        ["Gearbox", "6-Speed", "6-Speed"],
-        ["Weight", "162 kg", "168 kg"],
-        ["Mileage", "30-35 kmpl", "25-30 kmpl"],
-        ["Top Speed", "145 kmph", "170+ kmph"],
-        ["Price (Ex-showroom)", "Lower", "Higher"]
+        [
+          "Engine",
+          "249cc",
+          "399cc"
+        ],
+        [
+          "Power",
+          "31 PS",
+          "46 PS"
+        ],
+        [
+          "Torque",
+          "25 Nm",
+          "39 Nm"
+        ],
+        [
+          "Gearbox",
+          "6-Speed",
+          "6-Speed"
+        ],
+        [
+          "Weight",
+          "162 kg",
+          "168 kg"
+        ],
+        [
+          "Mileage (indicative)",
+          "30-35 kmpl",
+          "25-30 kmpl"
+        ],
+        [
+          "Top speed (claimed)",
+          "145 kmph",
+          "170+ kmph"
+        ],
+        [
+          "Price (ex-showroom, Delhi, 2026)",
+          "About ₹2.21 lakh",
+          "₹3.39 lakh (390 Duke R, 399cc)"
+        ]
       ]
     },
     {
@@ -145,11 +195,23 @@
     },
     {
       "type": "table",
-      "headers": ["Specification", "Duke 250"],
+      "headers": [
+        "Specification",
+        "Duke 250"
+      ],
       "rows": [
-        ["Engine", "249cc"],
-        ["Power", "31 PS"],
-        ["Torque", "25 Nm"]
+        [
+          "Engine",
+          "249cc"
+        ],
+        [
+          "Power",
+          "31 PS"
+        ],
+        [
+          "Torque",
+          "25 Nm"
+        ]
       ]
     },
     {
@@ -174,20 +236,32 @@
     },
     {
       "type": "table",
-      "headers": ["Specification", "Duke 390"],
+      "headers": [
+        "Specification",
+        "Duke 390"
+      ],
       "rows": [
-        ["Engine", "399cc"],
-        ["Power", "46 PS"],
-        ["Torque", "39 Nm"]
+        [
+          "Engine",
+          "399cc"
+        ],
+        [
+          "Power",
+          "46 PS"
+        ],
+        [
+          "Torque",
+          "39 Nm"
+        ]
       ]
     },
     {
       "type": "p",
-      "text": "**The Duke 390 feels explosive.**"
+      "text": "**With 46 PS on tap, the 399cc 390 Duke is built to feel much quicker.**"
     },
     {
       "type": "p",
-      "text": "**Twist the throttle and the bike takes off hard.**"
+      "text": "**Expect strong acceleration, especially through the mid-range.**"
     },
     {
       "type": "p",
@@ -211,7 +285,7 @@
     },
     {
       "type": "p",
-      "text": "**Performance enthusiasts will notice the extra power right away.**"
+      "text": "**Performance enthusiasts will want the extra power.**"
     },
     {
       "type": "h2",
@@ -284,12 +358,11 @@
       "type": "image",
       "url": "https://res.cloudinary.com/gwy8xgtr/image/upload/v1795439257/KTM-Duke-comparison-1_aokwqb.webp",
       "alt": "KTM Duke 390 vs Duke 250 comparison",
-      "caption": "",
-      "link": "https://rideverdict.in/"
+      "caption": ""
     },
     {
       "type": "p",
-      "text": "KTM motorcycles are truly the best on highways."
+      "text": "KTM’s Dukes are known for strong highway manners."
     },
     {
       "type": "h3",
@@ -301,7 +374,7 @@
     },
     {
       "type": "p",
-      "text": "The bike feels comfortable and stable."
+      "text": "The 250 Duke should be comfortable and stable at these speeds."
     },
     {
       "type": "h3",
@@ -313,7 +386,7 @@
     },
     {
       "type": "p",
-      "text": "The motorcycle feels effortless even at triple-digit speeds."
+      "text": "Extra power should make triple-digit cruising less strained."
     },
     {
       "type": "h3",
@@ -325,7 +398,7 @@
     },
     {
       "type": "p",
-      "text": "**The additional power transforms highway riding.**"
+      "text": "**The additional power makes a real difference on highways.**"
     },
     {
       "type": "h2",
@@ -337,11 +410,27 @@
     },
     {
       "type": "table",
-      "headers": ["Riding Condition", "Duke 250", "Duke 390"],
+      "headers": [
+        "Riding Condition",
+        "Duke 250",
+        "Duke 390"
+      ],
       "rows": [
-        ["City", "30-35 kmpl", "25-30 kmpl"],
-        ["Highway", "35-38 kmpl", "30-34 kmpl"],
-        ["Mixed", "32-36 kmpl", "27-31 kmpl"]
+        [
+          "City",
+          "30-35 kmpl",
+          "25-30 kmpl"
+        ],
+        [
+          "Highway",
+          "35-38 kmpl",
+          "30-34 kmpl"
+        ],
+        [
+          "Mixed",
+          "32-36 kmpl",
+          "27-31 kmpl"
+        ]
       ]
     },
     {
@@ -354,7 +443,7 @@
     },
     {
       "type": "p",
-      "text": "**The Duke 250 has a distinctly better fuel economy.**"
+      "text": "**The Duke 250 is the more economical of the two.**"
     },
     {
       "type": "h2",
@@ -507,15 +596,28 @@
     },
     {
       "type": "table",
-      "headers": ["Model", "Approx Price"],
+      "headers": [
+        "Model",
+        "Approx. ex-showroom price (Delhi, 2026)"
+      ],
       "rows": [
-        ["Duke 250", "₹2.30–2.45 Lakh"],
-        ["Duke 390", "₹2.95–3.15 Lakh"]
+        [
+          "KTM 250 Duke",
+          "About ₹2.21 lakh (mid-2026 listing)"
+        ],
+        [
+          "KTM 390 Duke (350cc, new)",
+          "₹2.77 lakh"
+        ],
+        [
+          "KTM 390 Duke R (399cc)",
+          "₹3.39 lakh"
+        ]
       ]
     },
     {
       "type": "p",
-      "text": "**The Duke 390 costs significantly more.**"
+      "text": "**The 399cc 390 Duke R costs roughly ₹1.18 lakh more than the 250 Duke, and the 350cc 390 Duke roughly ₹56,000 more.** KTM has revised prices more than once in 2026, so confirm the current figure with KTM India or your dealer. Work out the monthly cost with our [bike EMI calculator](/bike-emi-calculator/) and compare running costs with the [fuel cost calculator](/fuel-cost-calculator/)."
     },
     {
       "type": "h2",
@@ -634,14 +736,35 @@
     },
     {
       "type": "table",
-      "headers": ["Category", "Winner"],
+      "headers": [
+        "Category",
+        "Winner"
+      ],
       "rows": [
-        ["Performance", "Duke 390"],
-        ["Mileage", "Duke 250"],
-        ["Comfort", "Duke 250"],
-        ["Features", "Duke 390"],
-        ["Highway Riding", "Duke 390"],
-        ["Value for Money", "Duke 250"]
+        [
+          "Performance",
+          "Duke 390"
+        ],
+        [
+          "Mileage",
+          "Duke 250"
+        ],
+        [
+          "Comfort",
+          "Duke 250"
+        ],
+        [
+          "Features",
+          "Duke 390"
+        ],
+        [
+          "Highway Riding",
+          "Duke 390"
+        ],
+        [
+          "Value for Money",
+          "Duke 250"
+        ]
       ]
     },
     {
@@ -654,7 +777,20 @@
     },
     {
       "type": "p",
-      "text": "However, if you are a true enthusiast looking for adrenaline-filled rides and cutting-edge features, the **KTM Duke 390 remains one of the most exciting motorcycles under ₹3.5 lakh in India.**"
+      "text": "However, if you are a true enthusiast looking for adrenaline-filled rides and cutting-edge features, the **399cc KTM 390 Duke remains one of the most exciting motorcycles under ₹3.5 lakh in India.**"
+    },
+    {
+      "type": "h2",
+      "text": "Related Reading"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "[Yamaha MT-15 guide](/yamaha-mt15-2026-review/): if a 155cc naked bike is enough for you",
+        "[TVS Apache RTX 300](/tvs-apache-rtx-300-review-2026/): an adventure-style alternative from ₹1.99 lakh",
+        "[Kawasaki Ninja 300 and other Kawasaki prices](/2026-kawasaki-bikes-price-list-india/): a different way to spend ₹3–3.5 lakh",
+        "[Maintenance cost calculator](/bike-maintenance-cost-calculator/): budget your service costs before you choose"
+      ]
     },
     {
       "type": "faq",
@@ -665,7 +801,7 @@
         },
         {
           "q": "Which bike gives better mileage?",
-          "a": "The Duke 250 delivers better mileage than the Duke 390."
+          "a": "The Duke 250 is generally the more economical of the two, based on typical claimed figures."
         },
         {
           "q": "Is Duke 250 good for beginners?",
@@ -678,6 +814,10 @@
         {
           "q": "Is Duke 390 difficult to ride in the city?",
           "a": "Not difficult, but its aggressive power delivery can feel excessive in heavy traffic."
+        },
+        {
+          "q": "What is the difference between the 350cc 390 Duke and the 390 Duke R?",
+          "a": "KTM launched a 350cc 390 Duke in April 2026 at a lower price to benefit from the 18% GST slab, while the 399cc model continues as the 390 Duke R. The 399cc engine makes 46 PS; check KTM India for the 350cc model’s figures."
         }
       ]
     }

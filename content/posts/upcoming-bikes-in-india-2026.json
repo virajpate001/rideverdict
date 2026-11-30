@@ -1,17 +1,21 @@
 {
-  "title": "Upcoming Bikes in India 2026: 5 New Launches",
-  "seoTitle": "Upcoming Bikes in India 2026: 5 New Launches",
+  "title": "Upcoming Bikes in India 2026: Launches to Watch Before 2027",
+  "seoTitle": "Upcoming Bikes in India 2026: Launches, Prices & Status",
   "slug": "upcoming-bikes-in-india-2026",
   "excerpt": "Explore upcoming bikes in India 2026, including the Triumph Bonneville 400, Norton Atlas, Bajaj Adventure and Royal Enfield Flying Flea S6.",
-   "categories": [
-    "upcoming-bikes",
-    "bike-news",
-    "best-bikes"
+  "categories": [
+    "upcoming-bikes"
   ],
-  "tags": ["New bikes in India 2026", "Triumph Bonneville 400 launch", "Upcoming adventure bikes in India", "Upcoming bikes before 2027", "Upcoming bikes launching in India"],
+  "tags": [
+    "New bikes in India 2026",
+    "Triumph Bonneville 400 launch",
+    "Upcoming adventure bikes in India",
+    "Upcoming bikes before 2027",
+    "Upcoming bikes launching in India"
+  ],
   "date": "2026-11-23",
-  "updated": "2026-11-23",
-  "author": "RideVerdict Team", 
+  "updated": "2026-11-28",
+  "author": "RideVerdict Team",
   "image": {
     "url": "https://res.cloudinary.com/gwy8xgtr/image/upload/v1795694401/Upcoming-bikes-launching-in-India-in-2026-including-retro-adventure-and-electric-motorcycles-1_zntxae.webp",
     "alt": "Upcoming Bikes in India 2026"
@@ -33,7 +37,11 @@
     },
     {
       "type": "callout",
-      "text": "**Quick verdict:** The last few months of 2026 look packed for Indian riders — a modern-classic Triumph Bonneville 400, the premium Norton Atlas and Atlas GT, an accessible Bajaj adventure bike and Royal Enfield’s electric Flying Flea S6 all arrive in this window. If any of these segments match how you ride, waiting is worth it — but always confirm final prices, specs and delivery timelines before booking."
+      "text": "**Quick verdict:** The last few months of 2026 look packed for Indian riders — a modern-classic Triumph Bonneville 400, the premium Norton Atlas and Atlas GT, an accessible Bajaj adventure bike and Royal Enfield’s electric Flying Flea S6 are all expected around this window. If any of these segments match how you ride, waiting is worth it — but always confirm final prices, specs and delivery timelines before booking."
+    },
+    {
+      "type": "callout",
+      "text": "**Status check, 28 November 2026:** We re-checked the Norton Atlas for this update. Listings from September and October 2026 still described its India launch as expected (around October–November 2026), and estimated prices differed widely between portals, so treat any price you see as a guess until Norton and TVS announce it. We have not re-verified the other four bikes since our last update, so their status below reflects earlier reporting. Always confirm with the manufacturer before booking."
     },
     {
       "type": "p",
@@ -49,13 +57,37 @@
     },
     {
       "type": "table",
-      "headers": ["Upcoming Bike", "Segment", "Expected Timeline"],
+      "headers": [
+        "Upcoming Bike",
+        "Segment",
+        "Expected Timeline"
+      ],
       "rows": [
-        ["Triumph Bonneville 400", "Modern retro", "Late 2026"],
-        ["Norton Atlas", "Adventure touring", "Late 2026"],
-        ["Norton Atlas GT", "Road-focused touring", "Late 2026"],
-        ["Bajaj Adventure", "Entry-level adventure", "Late 2026 or early 2027"],
-        ["Royal Enfield Flying Flea S6", "Electric scrambler", "2026; timing subject to confirmation"]
+        [
+          "Triumph Bonneville 400",
+          "Modern retro",
+          "Late 2026"
+        ],
+        [
+          "Norton Atlas",
+          "Adventure touring",
+          "Late 2026"
+        ],
+        [
+          "Norton Atlas GT",
+          "Road-focused touring",
+          "Late 2026"
+        ],
+        [
+          "Bajaj Adventure",
+          "Entry-level adventure",
+          "Late 2026 or early 2027"
+        ],
+        [
+          "Royal Enfield Flying Flea S6",
+          "Electric scrambler",
+          "2026; timing subject to confirmation"
+        ]
       ]
     },
     {
@@ -121,12 +153,27 @@
     },
     {
       "type": "table",
-      "headers": ["Detail", "Information"],
+      "headers": [
+        "Detail",
+        "Information"
+      ],
       "rows": [
-        ["Expected launch", "Late 2026"],
-        ["Expected price", "Not officially confirmed"],
-        ["Engine", "Expected 349cc, liquid-cooled, single-cylinder"],
-        ["Segment", "Modern retro"]
+        [
+          "Expected launch",
+          "Late 2026"
+        ],
+        [
+          "Expected price",
+          "Not officially confirmed"
+        ],
+        [
+          "Engine",
+          "Expected 349cc, liquid-cooled, single-cylinder"
+        ],
+        [
+          "Segment",
+          "Modern retro"
+        ]
       ]
     },
     {
@@ -209,14 +256,35 @@
     },
     {
       "type": "table",
-      "headers": ["Specification", "Norton Atlas"],
+      "headers": [
+        "Specification",
+        "Norton Atlas"
+      ],
       "rows": [
-        ["Engine", "585cc, parallel-twin"],
-        ["Maximum power", "69 bhp"],
-        ["Peak torque", "57.5 Nm"],
-        ["Gearbox", "6-speed"],
-        ["Front wheel", "19-inch"],
-        ["Riding category", "Adventure touring"]
+        [
+          "Engine",
+          "585cc, parallel-twin"
+        ],
+        [
+          "Maximum power",
+          "69 bhp"
+        ],
+        [
+          "Peak torque",
+          "57.5 Nm"
+        ],
+        [
+          "Gearbox",
+          "6-speed"
+        ],
+        [
+          "Front wheel",
+          "19-inch"
+        ],
+        [
+          "Riding category",
+          "Adventure touring"
+        ]
       ]
     },
     {
@@ -254,12 +322,27 @@
     },
     {
       "type": "table",
-      "headers": ["Detail", "Information"],
+      "headers": [
+        "Detail",
+        "Information"
+      ],
       "rows": [
-        ["Expected India launch", "Late 2026"],
-        ["Expected price", "Not officially confirmed"],
-        ["Engine", "585cc parallel-twin"],
-        ["Manufacturing", "TVS Hosur facility"]
+        [
+          "Expected India launch",
+          "Late 2026"
+        ],
+        [
+          "Expected price",
+          "Not officially confirmed"
+        ],
+        [
+          "Engine",
+          "585cc parallel-twin"
+        ],
+        [
+          "Manufacturing",
+          "TVS Hosur facility"
+        ]
       ]
     },
     {
@@ -311,13 +394,37 @@
     },
     {
       "type": "table",
-      "headers": ["Feature", "Norton Atlas", "Norton Atlas GT"],
+      "headers": [
+        "Feature",
+        "Norton Atlas",
+        "Norton Atlas GT"
+      ],
       "rows": [
-        ["Primary focus", "Adventure touring", "Road touring"],
-        ["Front wheel", "19-inch", "17-inch"],
-        ["Rear wheel", "Adventure-oriented setup", "17-inch"],
-        ["Engine", "585cc parallel-twin", "585cc parallel-twin"],
-        ["Ideal use", "Highways and varied terrain", "Roads and long-distance touring"]
+        [
+          "Primary focus",
+          "Adventure touring",
+          "Road touring"
+        ],
+        [
+          "Front wheel",
+          "19-inch",
+          "17-inch"
+        ],
+        [
+          "Rear wheel",
+          "Adventure-oriented setup",
+          "17-inch"
+        ],
+        [
+          "Engine",
+          "585cc parallel-twin",
+          "585cc parallel-twin"
+        ],
+        [
+          "Ideal use",
+          "Highways and varied terrain",
+          "Roads and long-distance touring"
+        ]
       ]
     },
     {
@@ -414,12 +521,27 @@
     },
     {
       "type": "table",
-      "headers": ["Detail", "Information"],
+      "headers": [
+        "Detail",
+        "Information"
+      ],
       "rows": [
-        ["Expected launch", "Late 2026 or early 2027"],
-        ["Expected price", "Not officially confirmed"],
-        ["Expected engine", "Around 250cc"],
-        ["Segment", "Entry-level adventure"]
+        [
+          "Expected launch",
+          "Late 2026 or early 2027"
+        ],
+        [
+          "Expected price",
+          "Not officially confirmed"
+        ],
+        [
+          "Expected engine",
+          "Around 250cc"
+        ],
+        [
+          "Segment",
+          "Entry-level adventure"
+        ]
       ]
     },
     {
@@ -519,12 +641,27 @@
     },
     {
       "type": "table",
-      "headers": ["Detail", "Information"],
+      "headers": [
+        "Detail",
+        "Information"
+      ],
       "rows": [
-        ["Expected launch", "2026; exact timing to be confirmed"],
-        ["Expected price", "Not officially confirmed"],
-        ["Powertrain", "Fully electric"],
-        ["Segment", "Electric scrambler"]
+        [
+          "Expected launch",
+          "2026; exact timing to be confirmed"
+        ],
+        [
+          "Expected price",
+          "Not officially confirmed"
+        ],
+        [
+          "Powertrain",
+          "Fully electric"
+        ],
+        [
+          "Segment",
+          "Electric scrambler"
+        ]
       ]
     },
     {
@@ -563,13 +700,43 @@
     },
     {
       "type": "table",
-      "headers": ["Motorcycle", "Engine / Powertrain", "Main Purpose", "Launch Outlook"],
+      "headers": [
+        "Motorcycle",
+        "Engine / Powertrain",
+        "Main Purpose",
+        "Launch Outlook"
+      ],
       "rows": [
-        ["Triumph Bonneville 400", "Expected 349cc petrol engine", "Modern classic", "Late 2026"],
-        ["Norton Atlas", "585cc petrol twin", "Adventure touring", "Late 2026"],
-        ["Norton Atlas GT", "585cc petrol twin", "Road touring", "Late 2026"],
-        ["Bajaj Adventure", "Expected around 250cc petrol", "Accessible adventure riding", "Late 2026 / early 2027"],
-        ["Flying Flea S6", "Electric", "Urban and scrambler-style riding", "Timing to be confirmed"]
+        [
+          "Triumph Bonneville 400",
+          "Expected 349cc petrol engine",
+          "Modern classic",
+          "Late 2026"
+        ],
+        [
+          "Norton Atlas",
+          "585cc petrol twin",
+          "Adventure touring",
+          "Late 2026"
+        ],
+        [
+          "Norton Atlas GT",
+          "585cc petrol twin",
+          "Road touring",
+          "Late 2026"
+        ],
+        [
+          "Bajaj Adventure",
+          "Expected around 250cc petrol",
+          "Accessible adventure riding",
+          "Late 2026 / early 2027"
+        ],
+        [
+          "Flying Flea S6",
+          "Electric",
+          "Urban and scrambler-style riding",
+          "Timing to be confirmed"
+        ]
       ]
     },
     {
@@ -641,7 +808,7 @@
       "items": [
         "Confirm the official launch date. A test-bike sighting does not mean deliveries are about to begin.",
         "Check the final ex-showroom price. Online estimates may differ from the official price.",
-        "Calculate the on-road price. Include registration, insurance and applicable charges.",
+        "Calculate the on-road price. Include registration, insurance and applicable charges, and estimate the monthly cost with our [bike EMI calculator](/bike-emi-calculator/).",
         "Verify the specifications. Engine output, weight, features and equipment may change between prototypes and production models.",
         "Ask about delivery timelines. A launch announcement does not guarantee immediate availability.",
         "Check service support. This is particularly important for premium and electric motorcycles.",
@@ -662,7 +829,7 @@
     },
     {
       "type": "p",
-      "text": "For example, buyers considering an entry-level adventure motorcycle can compare the upcoming Bajaj model with existing options such as the Hero Xpulse 210. Those interested in premium touring should compare the Norton Atlas family with established middleweight motorcycles after the India prices are announced."
+      "text": "For example, buyers considering an entry-level adventure motorcycle can compare the upcoming Bajaj model with existing options such as the Hero Xpulse 210 or the already-launched [TVS Apache RTX 300](/tvs-apache-rtx-300-review-2026/). Those interested in premium touring should compare the Norton Atlas family with established middleweight motorcycles after the India prices are announced."
     },
     {
       "type": "h2",
@@ -683,6 +850,18 @@
     {
       "type": "p",
       "text": "Planning to buy a new bike in 2026? Keep following RideVerdict for upcoming motorcycle launches, price updates, detailed reviews and comparisons."
+    },
+    {
+      "type": "h2",
+      "text": "Related Reading"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "[TVS Apache RTX 300](/tvs-apache-rtx-300-review-2026/): an adventure bike you can already buy",
+        "[Kawasaki price list](/2026-kawasaki-bikes-price-list-india/): approximate prices across Kawasaki’s lineup",
+        "[Bike EMI calculator](/bike-emi-calculator/): plan the monthly cost before you book"
+      ]
     },
     {
       "type": "faq",

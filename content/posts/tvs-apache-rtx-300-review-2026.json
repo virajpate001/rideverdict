@@ -1,15 +1,20 @@
 {
-  "title": "TVS Apache RTX 300 Review 2026: Pros, Cons & Verdict",
-  "seoTitle": "TVS Apache RTX 300 Review 2026 | Price, Mileage, Pros & Cons",
+  "title": "TVS Apache RTX 300: Price, Specs, Pros, Cons & Who Should Buy (2026)",
+  "seoTitle": "TVS Apache RTX 300 2026: Price, Specs, Pros & Cons",
   "slug": "tvs-apache-rtx-300-review-2026",
-  "excerpt": "In-depth TVS Apache RTX 300 review covering design, performance, mileage, comfort, features, expected price, pros, cons and who should buy it.",
+  "excerpt": "TVS Apache RTX 300 explained: launch price, specs, features, rivals, pros, cons and who should buy TVS's first adventure-touring motorcycle.",
   "categories": [
-        "best-bikes",
-        "bike-news"
-    ],
-  "tags": ["Apache RTX 300 Mileage", "Apache RTX 300 Price", "Apache RTX 300 Pros and Cons", "Apache RTX 300 Review", "TVS Adventure Bike"],
+    "bike-reviews"
+  ],
+  "tags": [
+    "Apache RTX 300 price",
+    "Apache RTX 300 specs",
+    "Apache RTX 300 pros and cons",
+    "TVS adventure bike",
+    "Apache RTX 300 vs rivals"
+  ],
   "date": "2026-11-23",
-  "updated": "2026-11-23",
+  "updated": "2026-11-28",
   "author": "RideVerdict Team",
   "image": {
     "url": "https://res.cloudinary.com/gwy8xgtr/image/upload/v1795689402/TVS-Apache-RTX-300-Review-2026-_-Price-Mileage-Pros-Cons-1_ra5uie.webp",
@@ -20,19 +25,19 @@
   "content": [
     {
       "type": "p",
-      "text": "TVS Apache RTX 300 Review, India is seeing a surge in the popularity of adventure motorcycles and TVS has jumped on the bandwagon with the much-awaited Apache RTX 300. The RTX 300 is built for riders who want a mix of everyday utility and weekend adventure, and it offers modern styling, a new engine platform, premium features and long-distance comfort."
+      "text": "The TVS Apache RTX 300 is TVS’s first adventure-touring motorcycle. It was launched on 15 October 2025 at an introductory ex-showroom price of ₹1.99 lakh and is built on TVS’s new RT-XD4 engine platform. It is aimed at riders who want everyday usability with weekend touring ability."
     },
     {
       "type": "p",
-      "text": "But is it worth the buy? Can it take on the likes of the KTM Adventure 250, Suzuki V-Strom SX, BMW G 310 GS and Royal Enfield Himalayan?"
+      "text": "Is it worth buying, and how does it compare with the Suzuki V-Strom SX, Yezdi Adventure, KTM 250 Adventure and Royal Enfield Himalayan 450? This guide covers the design, engine, features, price, rivals, pros, cons and who should (or should not) buy it."
     },
     {
       "type": "callout",
-      "text": "**Quick verdict:** The TVS Apache RTX 300 is shaping up to be one of the most compelling mid-capacity adventure bikes in India. It blends a new 300cc engine, touring-focused ergonomics, a feature-rich TFT package and expected aggressive pricing of ₹2.60–₹2.90 lakh. Buy it if you want a versatile ADV for daily rides and weekend touring; skip it if you mostly ride in dense city traffic or want a hardcore off-roader."
+      "text": "**Quick verdict:** On paper, the RTX 300 is one of the better-value ADV-style bikes you can buy: a 299cc engine making about 35.5 hp, a six-speed gearbox with slipper clutch, a TFT display with Bluetooth navigation and a starting price below ₹2 lakh. Buy it if you ride highways often and want a bike for weekend trips; skip it if you ride mostly in dense city traffic or want a hardcore off-roader."
     },
     {
       "type": "p",
-      "text": "This in-depth review will go over everything you need to know – design, performance, mileage, comfort, features, pros, cons, and who shouldn’t buy this motorcycle."
+      "text": "**How we put this guide together:** it is based on TVS’s published specifications and independent launch coverage and price listings, not our own long-term ownership data. We will add our own mileage logs and ride notes here, with dates, when we have them."
     },
     {
       "type": "h2",
@@ -40,18 +45,48 @@
     },
     {
       "type": "table",
-      "headers": ["Specification", "Details"],
+      "headers": [
+        "Specification",
+        "Details"
+      ],
       "rows": [
-        ["Engine", "299cc Liquid-Cooled"],
-        ["Power", "Approx. 35 PS"],
-        ["Torque", "Approx. 28.5 Nm"],
-        ["Gearbox", "6-Speed"],
-        ["Cooling", "Liquid Cooled"],
-        ["Fuel Tank", "Around 18 Litres"],
-        ["Expected Mileage", "30–35 kmpl"],
-        ["Weight", "Approx. 180–190 kg"],
-        ["Expected Price", "₹2.60–₹2.90 Lakh"]
+        [
+          "Engine",
+          "299.1cc, liquid-cooled, single-cylinder (RT-XD4)"
+        ],
+        [
+          "Power",
+          "About 35.5 hp at 9,000 rpm"
+        ],
+        [
+          "Torque",
+          "28.5 Nm at 7,000 rpm"
+        ],
+        [
+          "Gearbox",
+          "6-speed with slipper and assist clutch"
+        ],
+        [
+          "Kerb weight (listed)",
+          "About 180 kg"
+        ],
+        [
+          "Seat height (listed)",
+          "About 835 mm"
+        ],
+        [
+          "Fuel tank (listed)",
+          "About 12.5 litres"
+        ],
+        [
+          "Ex-showroom price",
+          "About ₹1.99–2.34 lakh across variants (2026 listings)"
+        ]
       ]
+    },
+    {
+      "type": "p",
+      "text": "Weight, seat height and tank size are taken from price-portal listings and can differ slightly from TVS’s own figures, so check them against TVS’s website."
     },
     {
       "type": "image",
@@ -70,35 +105,21 @@
     },
     {
       "type": "p",
-      "text": "The Apache RTR series has been developed with a different purpose but the RTX 300 has been developed as a purpose-built adventure motorcycle."
-    },
-    {
-      "type": "p",
-      "text": "Key highlights include:"
+      "text": "The Apache RTR series is built for performance riding, whereas the RTX 300 is TVS’s purpose-built adventure motorcycle. Its key design elements include:"
     },
     {
       "type": "ul",
       "items": [
         "Tall windscreen",
-        "LED projector headlamp",
+        "Full-LED lighting",
         "Split seat",
-        "Long-travel suspension",
-        "Large fuel tank",
-        "Hand guards",
-        "Rugged body panels"
+        "Adventure-style upright stance",
+        "Large, flat-style fuel tank and body panels"
       ]
     },
     {
       "type": "p",
-      "text": "The stance is muscular and the instant premium ADV appeal is present."
-    },
-    {
-      "type": "p",
-      "text": "Verdict"
-    },
-    {
-      "type": "p",
-      "text": "⭐⭐⭐⭐⭐ (5/5)"
+      "text": "The result is a bike that looks the part of a modern ADV without looking over the top."
     },
     {
       "type": "h2",
@@ -106,69 +127,23 @@
     },
     {
       "type": "h3",
-      "text": "Brand-New 300cc Engine"
+      "text": "The New RT-XD4 Engine"
     },
     {
       "type": "p",
-      "text": "The RTX 300 has TVS’s all new RT-XD4 engine."
+      "text": "The RTX 300 uses TVS’s all-new 299.1cc RT-XD4 liquid-cooled engine. The numbers (about 35.5 hp and 28.5 Nm) put it in the same league as other 250–400cc adventure bikes."
     },
     {
       "type": "p",
-      "text": "Expected Performance"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Smooth power delivery",
-        "Strong low-end torque",
-        "Highway-friendly gearing",
-        "Refined engine character"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "This is not a high revving sports bike engine so the emphasis is more on usable torque for touring and mild off-roading."
-    },
-    {
-      "type": "p",
-      "text": "Performance Rating"
-    },
-    {
-      "type": "p",
-      "text": "⭐⭐⭐⭐ (4/5)"
+      "text": "This is a touring-oriented engine rather than a high-revving sports motor, so the focus is on usable mid-range for highway cruising and light trails. We have not yet ridden it back to back with rivals, so we are not publishing performance ratings."
     },
     {
       "type": "h2",
-      "text": "City Riding Experience"
+      "text": "City Riding"
     },
     {
       "type": "p",
-      "text": "The RTX 300 is an adventure bike but still easy to handle in city traffic."
-    },
-    {
-      "type": "p",
-      "text": "Advantages"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Upright riding posture",
-        "Wide handlebars",
-        "Excellent visibility",
-        "Comfortable seat",
-        "Smooth clutch action"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "Downsides"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Slightly heavy for beginners",
-        "Wide body in tight traffic"
-      ]
+      "text": "On paper the RTX 300 should be manageable in the city thanks to its upright seating and wide handlebar. The caution is size: at roughly 180 kg and a seat height of around 835 mm, it can feel tall and heavy for short riders and complete beginners, especially in stop-start traffic."
     },
     {
       "type": "h2",
@@ -176,25 +151,7 @@
     },
     {
       "type": "p",
-      "text": "This is where the Apache RTX 300 really shines."
-    },
-    {
-      "type": "p",
-      "text": "Highway Strengths"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Comfortable cruising at 100–120 km/h",
-        "Good wind protection",
-        "Stable chassis",
-        "Relaxed ergonomics",
-        "Large fuel tank for longer range"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "The comfortable riding triangle will also be appreciated by tourers."
+      "text": "This is where the RTX 300 should do its best work. TVS says the riding triangle is optimised for a relaxed, upright posture, and the tall windscreen and six-speed gearbox suit highway cruising. The 12.5-litre tank is smaller than some rivals’, so plan fuel stops on long routes. Take a long test ride to judge wind protection and seat comfort for your own height."
     },
     {
       "type": "h2",
@@ -202,203 +159,7 @@
     },
     {
       "type": "p",
-      "text": "The RTX 300 isn’t an extreme off-roader, but it should be able to handle:"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Gravel roads",
-        "Broken roads",
-        "Dirt tracks",
-        "Light trails"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "It’s a great option for weekend adventures with its long-travel suspension and dual-purpose design."
-    },
-    {
-      "type": "h2",
-      "text": "Ride Quality & Comfort"
-    },
-    {
-      "type": "p",
-      "text": "The suspension setup should be able to tackle rough roads well."
-    },
-    {
-      "type": "p",
-      "text": "Comfort Features"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Upright seating",
-        "Wide handlebar",
-        "Comfortable split seat",
-        "Good suspension travel"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "This makes it a good option for long rides."
-    },
-    {
-      "type": "h2",
-      "text": "Features"
-    },
-    {
-      "type": "p",
-      "text": "The TVS has packed the RTX 300 with modern technology."
-    },
-    {
-      "type": "p",
-      "text": "Expected Features"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "TFT Display",
-        "Bluetooth Connectivity",
-        "Navigation",
-        "Ride Modes",
-        "LED Lighting",
-        "USB Charging",
-        "Dual-Channel ABS",
-        "Switchable Rear ABS",
-        "Slipper Clutch",
-        "Traction Control (Expected)"
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Mileage"
-    },
-    {
-      "type": "p",
-      "text": "Expected fuel efficiency:"
-    },
-    {
-      "type": "table",
-      "headers": ["Riding Condition", "Mileage"],
-      "rows": [
-        ["City", "30 kmpl"],
-        ["Highway", "35 kmpl"],
-        ["Mixed", "32–33 kmpl"]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Safety Features"
-    },
-    {
-      "type": "p",
-      "text": "Safety equipment includes:"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Dual disc brakes",
-        "Dual-channel ABS",
-        "Switchable ABS",
-        "Radial tyres",
-        "Strong chassis",
-        "Premium suspension"
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Expected Price"
-    },
-    {
-      "type": "p",
-      "text": "Expected ex-showroom price:"
-    },
-    {
-      "type": "p",
-      "text": "₹2.60–₹2.90 Lakh"
-    },
-    {
-      "type": "h2",
-      "text": "Competitors"
-    },
-    {
-      "type": "table",
-      "headers": ["Bike", "Approx Price"],
-      "rows": [
-        ["KTM Adventure 250", "₹2.60 Lakh"],
-        ["Suzuki V-Strom SX", "₹2.20 Lakh"],
-        ["BMW G310GS", "₹3.30 Lakh"],
-        ["Royal Enfield Himalayan 450", "₹2.90 Lakh"],
-        ["Yezdi Adventure", "₹2.25 Lakh"]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Pros & Cons"
-    },
-    {
-      "type": "prosCons",
-      "pros": [
-        "Attractive adventure styling",
-        "Powerful new engine",
-        "Comfortable touring ergonomics",
-        "Modern TFT display",
-        "Premium build quality",
-        "Strong highway performance",
-        "Long-distance comfort",
-        "Expected good mileage"
-      ],
-      "cons": [
-        "Service network experience yet to be proven for ADV platform",
-        "May feel heavy in city traffic",
-        "Limited off-road capability compared to dedicated ADV bikes",
-        "Accessories availability may initially be limited"
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Who Should Buy the TVS Apache RTX 300?"
-    },
-    {
-      "type": "p",
-      "text": "Buy this bike if you:"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Love long-distance touring",
-        "Ride on highways frequently",
-        "Want an affordable adventure bike",
-        "Need a comfortable daily commuter",
-        "Want premium features",
-        "Prefer a modern ADV design"
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Who Should AVOID This Bike?"
-    },
-    {
-      "type": "p",
-      "text": "This motorcycle may not be ideal if you:"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Ride only in heavy city traffic",
-        "Want a lightweight motorcycle",
-        "Mostly commute short distances",
-        "Prefer aggressive sports-bike performance",
-        "Frequently tackle extreme off-road trails"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "If you’re strictly urban riding, a streetfighter or commuter bike might be more practical."
-    },
-    {
-      "type": "h2",
-      "text": "Expert Opinion"
+      "text": "The RTX 300 is best described as an adventure-tourer for gravel roads, broken roads and light trails, not a hardcore off-roader. Riders who plan to tackle serious trails should look at more off-road-focused machines and test them first."
     },
     {
       "type": "image",
@@ -408,51 +169,202 @@
       "link": "https://www.tvsmotor.com/premium/tvs-apache/apache-rtx"
     },
     {
-      "type": "p",
-      "text": "The Apache RTX 300 has the potential to be one of the strongest adventure motorcycles in its segment. TVS has combined a new engine platform with modern technology and touring-focused ergonomics, making it an exciting option for riders looking to step into the ADV category."
+      "type": "h2",
+      "text": "Features"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "TFT instrument cluster with Bluetooth connectivity and navigation",
+        "Ride modes",
+        "Full-LED lighting",
+        "Slipper and assist clutch",
+        "Bi-directional quickshifter on the higher variants (check variant-wise)",
+        "ABS (confirm the exact ABS setup on your variant)"
+      ]
     },
     {
       "type": "p",
-      "text": "If TVS can offer reliability, pricing and after-sales support, the RTX 300 could well be one of the best value-for-money adventure bikes in India."
+      "text": "Feature lists differ by variant, so compare Base, Top and BTO on TVS’s website or at the dealership before you choose."
     },
     {
       "type": "h2",
-      "text": "Final Verdict"
+      "text": "Mileage"
     },
     {
       "type": "p",
-      "text": "The TVS Apache RTX 300 appears to be an interesting adventure motorcycle that can be used for daily commutes and also for weekend exploration. The comfortable ergonomics, feature-rich package and expected competitive pricing make it an attractive choice for riders looking for a versatile machine."
+      "text": "We are not quoting a mileage figure here because we have not verified one. Adventure bikes in this class usually return noticeably less than 150cc commuters. When you ride one, record each fill-up tank to tank and use our [fuel cost calculator](/fuel-cost-calculator/) to see what it means for your monthly spend."
+    },
+    {
+      "type": "h2",
+      "text": "Price"
     },
     {
       "type": "p",
-      "text": "While it may not replace dedicated hardcore adventure motorcycles, it is capable enough with touring, occasional off-roading and daily commuting. If you’re a buyer after a modern mid-capacity ADV, the RTX 300 is certainly worth considering."
+      "text": "TVS launched the RTX 300 with introductory ex-showroom prices (Delhi) as below. Prices have since been revised and portals now list a range of about ₹1.99–2.34 lakh, so confirm the current figure with TVS."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Variant",
+        "Launch price (ex-showroom, Delhi)"
+      ],
+      "rows": [
+        [
+          "Base",
+          "₹1.99 lakh"
+        ],
+        [
+          "Top",
+          "₹2.14 lakh"
+        ],
+        [
+          "BTO (Built to Order)",
+          "₹2.29 lakh"
+        ]
+      ]
     },
     {
       "type": "p",
-      "text": "Overall Rating: ⭐⭐⭐⭐☆ (4.6/5)"
+      "text": "On-road prices are higher once registration and insurance are added; Autocar India’s Delhi on-road estimates ranged from about ₹2.27 to ₹2.71 lakh by variant. Estimate your EMI with our [bike EMI calculator](/bike-emi-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Competitors"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Bike",
+        "Approx. ex-showroom price (2026 listings)"
+      ],
+      "rows": [
+        [
+          "TVS Apache RTX 300",
+          "₹1.99–2.34 lakh"
+        ],
+        [
+          "Yezdi Adventure",
+          "₹2.06–2.13 lakh"
+        ],
+        [
+          "KTM 250 Adventure",
+          "About ₹2.46 lakh (Delhi)"
+        ],
+        [
+          "KTM 390 Adventure (350cc)",
+          "About ₹2.81 lakh (Delhi)"
+        ],
+        [
+          "Royal Enfield Himalayan 450",
+          "₹3.06–3.37 lakh"
+        ],
+        [
+          "Hero Xpulse 210",
+          "₹1.67–1.76 lakh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The Suzuki V-Strom SX is another rival; check its current price with Suzuki. Prices change often, so use these as a starting point only."
+    },
+    {
+      "type": "h2",
+      "text": "Pros & Cons"
+    },
+    {
+      "type": "prosCons",
+      "pros": [
+        "Competitive starting price for a 300cc adventure bike",
+        "About 35.5 hp from a modern liquid-cooled engine",
+        "TFT display with Bluetooth navigation and ride modes",
+        "Slipper and assist clutch; quickshifter on higher variants",
+        "Upright, touring-focused riding triangle"
+      ],
+      "cons": [
+        "Around 180 kg and an 835 mm seat can be a lot for short riders and beginners",
+        "12.5-litre tank limits range compared with bigger-tank rivals",
+        "Not a hardcore off-roader",
+        "Newer platform: long-term reliability and accessory support are still being proven"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Who Should Buy the TVS Apache RTX 300?"
+    },
+    {
+      "type": "p",
+      "text": "Consider it if you:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Enjoy long highway rides and weekend trips",
+        "Want a modern ADV-style bike on a ₹2–2.5 lakh budget",
+        "Like a feature-rich TFT display and quickshifter option",
+        "Want a more upright, relaxed posture than a sports bike"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Who Should Avoid It?"
+    },
+    {
+      "type": "p",
+      "text": "It may not suit you if you:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Ride almost only in heavy city traffic",
+        "Are short or a first-time rider who wants a lightweight bike",
+        "Plan serious off-road riding",
+        "Want the lowest running costs"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you are strictly an urban rider, a lighter naked bike such as the [Yamaha MT-15](/yamaha-mt15-2026-review/) may be more practical."
+    },
+    {
+      "type": "h2",
+      "text": "Our Take"
+    },
+    {
+      "type": "p",
+      "text": "The RTX 300 is a strong first adventure bike from TVS, with pricing that puts pressure on established rivals. Whether it is the right one for you depends on your height, riding mix and how important service support is where you live, so test ride it before booking, and compare it with rivals at the same dealer visit."
+    },
+    {
+      "type": "p",
+      "text": "Cross-shopping? Compare a performance naked bike with our [KTM Duke 390 vs Duke 250 guide](/ktm-duke-390-vs-duke-250-which-one-should-you-buy/), or see what is coming next in the segment in our [upcoming bikes guide](/upcoming-bikes-in-india-2026/), including Bajaj’s upcoming adventure motorcycle."
     },
     {
       "type": "faq",
       "items": [
         {
-          "q": "What is the expected price of TVS Apache RTX 300?",
-          "a": "Around ₹2.60–₹2.90 lakh (ex-showroom)."
+          "q": "Has the TVS Apache RTX 300 been launched in India?",
+          "a": "Yes. TVS launched it on 15 October 2025 at an introductory ex-showroom price of ₹1.99 lakh for the base variant."
         },
         {
-          "q": "What mileage can I expect from the Apache RTX 300?",
-          "a": "Approximately 30–35 kmpl depending on riding conditions."
+          "q": "What is the price of the TVS Apache RTX 300?",
+          "a": "Launch prices were ₹1.99 lakh (Base), ₹2.14 lakh (Top) and ₹2.29 lakh (BTO), ex-showroom Delhi. Portals now list a range of roughly ₹1.99–2.34 lakh. Confirm the current price with TVS."
+        },
+        {
+          "q": "What engine does the Apache RTX 300 use?",
+          "a": "A 299.1cc liquid-cooled single-cylinder RT-XD4 engine making about 35.5 hp and 28.5 Nm, paired with a six-speed gearbox."
         },
         {
           "q": "Is the Apache RTX 300 good for touring?",
-          "a": "Yes. Its upright ergonomics, large fuel tank, and wind protection make it suitable for long-distance touring."
+          "a": "On paper it suits touring thanks to its upright ergonomics, windscreen and six-speed gearbox, but its 12.5-litre tank means more frequent fuel stops. Test ride it for comfort."
         },
         {
           "q": "Can beginners ride the Apache RTX 300?",
-          "a": "Yes, but its weight and tall stance may require some confidence for new riders."
+          "a": "Confident beginners can, but its roughly 180 kg weight and tall seat can be a challenge for shorter or first-time riders."
         },
         {
           "q": "Who are the main competitors of the Apache RTX 300?",
-          "a": "KTM Adventure 250, Suzuki V-Strom SX, Royal Enfield Himalayan 450, BMW G 310 GS, and Yezdi Adventure."
+          "a": "The Yezdi Adventure, Suzuki V-Strom SX, KTM 250 Adventure, Hero Xpulse 210 and Royal Enfield Himalayan 450."
         }
       ]
     }

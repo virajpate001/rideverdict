@@ -1,12 +1,19 @@
 {
-  "title": "Yamaha MT-15 2026 Detailed Review",
-  "seoTitle": "Yamaha MT-15 2026 Detailed Review India",
+  "title": "Yamaha MT-15 V2 in 2026: Price, Mileage, Features, Pros & Cons",
+  "seoTitle": "Yamaha MT-15 V2 2026: Price, Mileage, Features, Pros & Cons",
   "slug": "yamaha-mt15-2026-review",
-  "excerpt": "Complete Yamaha MT-15 2026 review covering performance, mileage, top speed, features, comfort, price, pros and cons.",
-  "categories": ["bike-reviews","bike-news", "best-bikes"],
-  "tags": ["MT-15 top speed", "Yamaha MT-15 features", "Yamaha MT-15 mileage", "Yamaha MT-15 V3 review"],
+  "excerpt": "Yamaha MT-15 V2 explained for 2026: engine, claimed vs reported mileage, features, comfort, rivals, approximate price, pros and cons.",
+  "categories": [
+    "bike-reviews"
+  ],
+  "tags": [
+    "MT-15 top speed",
+    "Yamaha MT-15 features",
+    "Yamaha MT-15 mileage",
+    "Yamaha MT-15 V3 review"
+  ],
   "date": "2026-11-23",
-  "updated": "2026-11-23",
+  "updated": "2026-11-28",
   "author": "RideVerdict Team",
   "image": {
     "url": "https://res.cloudinary.com/gwy8xgtr/image/upload/v1795602781/Yamaha-MT-15-2026-Detailed-Review-1_lkhb7x.webp",
@@ -21,11 +28,15 @@
     },
     {
       "type": "p",
-      "text": "The new Yamaha MT-15 2026 comes with updated styling, refined performance, advanced technology and better riding comfort."
+      "text": "The current MT-15 V2 pairs a 155cc liquid-cooled engine with modern equipment such as dual-channel ABS, traction control and a Bluetooth-enabled instrument cluster."
     },
     {
       "type": "callout",
-      "text": "**Quick verdict:** The Yamaha MT-15 2026 is one of the most well-rounded 150cc streetfighters you can buy. It suits riders who want aggressive styling, strong performance, excellent mileage and premium Yamaha refinement in one package. Skip it only if you need more wind protection for highway touring or a roomier pillion seat."
+      "text": "**Quick verdict:** The Yamaha MT-15 V2 is one of the most well-rounded 150cc streetfighters on sale. It suits riders who want aggressive styling, strong performance, good mileage and Yamaha refinement in one package. Skip it only if you need more wind protection for highway touring or a roomier pillion seat."
+    },
+    {
+      "type": "p",
+      "text": "**How we put this guide together:** it is based on Yamaha’s published specifications and independent price and road-test listings, not our own long-term ownership data. We will add our own mileage logs here, with dates, when we have them."
     },
     {
       "type": "p",
@@ -140,14 +151,35 @@
     },
     {
       "type": "table",
-      "headers": ["Specification", "Details"],
+      "headers": [
+        "Specification",
+        "Details"
+      ],
       "rows": [
-        ["Engine", "155cc"],
-        ["Cooling", "Liquid-Cooled"],
-        ["Power", "18.4 PS"],
-        ["Torque", "14.1 Nm"],
-        ["Gearbox", "6-Speed"],
-        ["Technology", "VVA"]
+        [
+          "Engine",
+          "155cc"
+        ],
+        [
+          "Cooling",
+          "Liquid-Cooled"
+        ],
+        [
+          "Power",
+          "18.4 PS"
+        ],
+        [
+          "Torque",
+          "14.1 Nm"
+        ],
+        [
+          "Gearbox",
+          "6-Speed"
+        ],
+        [
+          "Technology",
+          "VVA"
+        ]
       ]
     },
     {
@@ -156,7 +188,7 @@
     },
     {
       "type": "p",
-      "text": "The engine feels lively and polished."
+      "text": "Reviewers and owners generally describe the engine as lively and refined."
     },
     {
       "type": "p",
@@ -176,11 +208,11 @@
     },
     {
       "type": "p",
-      "text": "The MT-15 is quick to accelerate and fun to ride."
+      "text": "The MT-15 is known for quick acceleration and a fun, rev-happy character."
     },
     {
       "type": "p",
-      "text": "It is one of the fastest motorcycles in the segment."
+      "text": "It is among the quicker bikes in the 150cc segment."
     },
     {
       "type": "h3",
@@ -188,7 +220,7 @@
     },
     {
       "type": "p",
-      "text": "The bike can achieve approximately 125–135 km/h top speed. The best cruising speed is around 85–100 km/h."
+      "text": "Top speed is claimed at roughly 125–135 km/h. The best cruising speed is around 85–100 km/h."
     },
     {
       "type": "h2",
@@ -196,19 +228,27 @@
     },
     {
       "type": "p",
-      "text": "Despite its sporty performance, the MT-15 delivers impressive mileage."
+      "text": "Despite its sporty performance, the MT-15 is reasonably economical for a performance-focused 155cc bike."
     },
     {
       "type": "h3",
-      "text": "Claimed Mileage"
+      "text": "Claimed vs Reported Mileage"
     },
     {
       "type": "table",
-      "headers": ["Riding Condition", "Mileage"],
+      "headers": [
+        "Source",
+        "Figure"
+      ],
       "rows": [
-        ["City", "45–50 kmpl"],
-        ["Highway", "50–55 kmpl"],
-        ["Mixed Riding", "48–52 kmpl"]
+        [
+          "ARAI-claimed (as listed by price portals)",
+          "Roughly 48–57 kmpl; listings differ"
+        ],
+        [
+          "Owner and road-test reports",
+          "Commonly in the 40–48 kmpl range in mixed riding"
+        ]
       ]
     },
     {
@@ -217,7 +257,7 @@
     },
     {
       "type": "p",
-      "text": "Most riders can expect 45–50 kmpl in daily usage. That is excellent for a performance-oriented motorcycle."
+      "text": "Real-world mileage depends on riding style, traffic and fuel quality. Expect something below the claimed figure, and measure yours tank to tank with our [fuel cost calculator](/fuel-cost-calculator/). E20 petrol can also trim mileage slightly; see [what E20 petrol means for your bike](/what-is-e20-petrol/)."
     },
     {
       "type": "h2",
@@ -229,19 +269,15 @@
     },
     {
       "type": "h3",
-      "text": "Digital Instrument Console"
-    },
-    {
-      "type": "h3",
-      "text": "Bluetooth Connectivity"
+      "text": "Digital Console and Bluetooth"
     },
     {
       "type": "p",
-      "text": "The Yamaha Y-Connect app offers:"
+      "text": "The MT-15 V2 gets a Bluetooth-enabled digital (TFT) instrument cluster, as listed by Autocar India."
     },
     {
-      "type": "h3",
-      "text": "Smart Features"
+      "type": "p",
+      "text": "Through Yamaha’s Y-Connect app, the bike offers features such as:"
     },
     {
       "type": "ul",
@@ -291,7 +327,7 @@
     },
     {
       "type": "p",
-      "text": "With its upright handlebar position, it makes riding around town comfortable. But the seating position can be considered somewhat sporty."
+      "text": "With its upright handlebar position, it makes riding around town comfortable. But the seating position can be considered somewhat sporty. Seat height is listed at 810 mm and kerb weight at 141 kg, which is useful to check against your own height."
     },
     {
       "type": "h3",
@@ -403,7 +439,7 @@
     },
     {
       "type": "p",
-      "text": "Despite its sporty performance, the MT-15 delivers impressive mileage."
+      "text": "Here is how the MT-15 compares with its closest rivals in the 125–160cc naked segment. The ratings below are our general impressions from specifications, not test-track results."
     },
     {
       "type": "h3",
@@ -411,28 +447,45 @@
     },
     {
       "type": "table",
-      "headers": ["Bike", "Power", "Mileage", "Best For"],
+      "headers": [
+        "Bike",
+        "Power",
+        "Mileage",
+        "Best For"
+      ],
       "rows": [
         [
-          { "text": "Yamaha MT-15", "link": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html" },
+          {
+            "text": "Yamaha MT-15",
+            "link": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html"
+          },
           "High",
-          "Excellent",
+          "Good",
           "Performance"
         ],
         [
-          { "text": "KTM Duke 125", "link": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-125-duke.html" },
+          {
+            "text": "KTM Duke 125",
+            "link": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-125-duke.html"
+          },
           "Moderate",
           "Average",
           "Styling"
         ],
         [
-          { "text": "Pulsar N160", "link": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160" },
+          {
+            "text": "Pulsar N160",
+            "link": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160"
+          },
           "Good",
           "Good",
           "Value"
         ],
         [
-          { "text": "Apache RTR 160", "link": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-2v" },
+          {
+            "text": "Apache RTR 160",
+            "link": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-2v"
+          },
           "Sporty",
           "Good",
           "Features"
@@ -459,19 +512,28 @@
     },
     {
       "type": "h3",
-      "text": "Expected Price in India"
+      "text": "Price in India"
     },
     {
       "type": "table",
-      "headers": ["Variant", "Expected Price"],
+      "headers": [
+        "Variant",
+        "Approx. ex-showroom price (2026 listings)"
+      ],
       "rows": [
-        ["Standard", "₹1.70 lakh"],
-        ["Deluxe", "₹1.80 lakh"]
+        [
+          "Standard",
+          "About ₹1.6–1.7 lakh"
+        ],
+        [
+          "Deluxe and special editions",
+          "About ₹1.7–1.95 lakh"
+        ]
       ]
     },
     {
       "type": "p",
-      "text": "Prices vary depending on city and dealer."
+      "text": "Portals list different figures (roughly ₹1.58–1.80 lakh across variants, and higher for special editions), and Yamaha revised prices slightly in April 2026. Autocar India showed an on-road estimate of about ₹1.96 lakh in Mumbai in October 2026. Confirm on Yamaha India and with your dealer, and check the monthly cost with our [bike EMI calculator](/bike-emi-calculator/)."
     },
     {
       "type": "h2",
@@ -510,12 +572,12 @@
         "Strong performance",
         "Excellent handling",
         "Good mileage",
-        "Premium Yamaha reliability"
+        "Yamaha’s reputation for reliability"
       ]
     },
     {
       "type": "p",
-      "text": "Then again, the Yamaha MT-15 2026 bike is one of the top bikes within its class."
+      "text": "The MT-15 V2 remains one of the top bikes in its class."
     },
     {
       "type": "p",
@@ -527,7 +589,7 @@
     },
     {
       "type": "p",
-      "text": "The Yamaha MT-15 2026 still ranks among the most captivating bikes in the performance category of motorcycles under 150cc."
+      "text": "The Yamaha MT-15 V2 still ranks among the most appealing performance bikes in the 150cc class."
     },
     {
       "type": "p",
@@ -540,19 +602,31 @@
         "Excellent refinement",
         "Fun-to-ride character",
         "Modern features",
-        "Strong fuel efficiency"
+        "Reasonable fuel efficiency"
       ]
     },
     {
       "type": "p",
-      "text": "The Yamaha MT-15 still makes for a very good sports motorcycle for youths, college kids, and those into motorcycles in 2026."
+      "text": "For young riders, students and enthusiasts, the MT-15 V2 is still a very good performance bike in 2026."
+    },
+    {
+      "type": "h2",
+      "text": "Related Reading"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "[KTM Duke 390 vs Duke 250](/ktm-duke-390-vs-duke-250-which-one-should-you-buy/): the step up in power and price",
+        "[Maintenance cost calculator](/bike-maintenance-cost-calculator/): estimate yearly service costs",
+        "[TVS Apache RTX 300](/tvs-apache-rtx-300-review-2026/): if you want something more upright and touring-focused"
+      ]
     },
     {
       "type": "faq",
       "items": [
         {
           "q": "What is the mileage of Yamaha MT-15 2026?",
-          "a": "The MT-15 delivers around 45–55 kmpl depending on riding style."
+          "a": "ARAI-claimed figures listed by portals range from roughly 48 to 57 kmpl, while owners and road tests commonly report around 40–48 kmpl in mixed riding."
         },
         {
           "q": "What is the top speed of MT-15?",
@@ -564,11 +638,11 @@
         },
         {
           "q": "Does MT-15 have dual-channel ABS?",
-          "a": "Yes, the latest version includes dual-channel ABS."
+          "a": "Yes. Dual-channel ABS is standard on the MT-15 V2."
         },
         {
           "q": "Is MT-15 suitable for beginners?",
-          "a": "Yes, it is lightweight, refined, and beginner-friendly."
+          "a": "It can suit riders who are already comfortable with a manual motorcycle: it is light (about 141 kg) and refined, but it is quick, so new riders should build experience gradually."
         },
         {
           "q": "Which is better: MT-15 or R15?",
