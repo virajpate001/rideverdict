@@ -886,7 +886,7 @@ html.menu-open {
 }
 @media (max-width: 1024px) {
   .article-layout {
-    grid-template-columns: 1fr;
+   grid-template-columns: minmax(0, 1fr);
   }
   .toc {
     position: static;
@@ -1290,7 +1290,7 @@ html.search-open{overflow:hidden}
 
 
 
-@media (max-width: 768px) {
+/* @media (max-width: 768px) {
 .article-layout{
      justify-content: flex-start;
     align-items: unset;
@@ -1298,4 +1298,4 @@ html.search-open{overflow:hidden}
     display: flex;
     flex-direction: column;
 }
-}
+} */
