@@ -131,13 +131,13 @@ export default function Home() {
                   </span>
                 </h2>
               </div>
-              <Link href="/blog/" className="btn btn-ghost" data-reveal>
+              <Link href="/blog/" className="btn btn-ghost intro">
                 View all blogs <Arrow />
               </Link>
             </div>
 
             <div className="feature-grid">
-              <div data-reveal>
+              <div className="intro">
                 <PostCard post={lead} size="lg" mask />
               </div>
               <div className="feature-side" data-stagger>
@@ -263,7 +263,7 @@ export default function Home() {
                 />
               </div>
             )}
-            <p data-reveal>
+            <p classnName="intro">
               RideVerdict helps motorcycle fans compare, review and find the
               best bikes available in India. Our mission is to deliver accurate
               information and expert insights that empower smarter buying

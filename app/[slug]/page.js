@@ -169,7 +169,7 @@ export default async function PostPage({ params }) {
         <section className="section alt">
           <div className="container">
             <div className="section-head">
-              <h2 className="h2" data-reveal>
+              <h2 className="h2 intro">
                 Keep <em className="hl">reading</em>
               </h2>
             </div>

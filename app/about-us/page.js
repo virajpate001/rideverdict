@@ -51,17 +51,17 @@ export default function About() {
       <section className="section">
         <div className="container split">
           <div>
-            <p className="eyebrow" data-reveal>Who we are</p>
-            <h2 className="h2" data-lines>
+            <p className="eyebrow intro">Who we are</p>
+            <h2 className="h2 intro">
               <span className="line"><span>Riders helping</span></span>
               <span className="line"><span>riders <em className="hl">choose.</em></span></span>
             </h2>
           </div>
           <div>
-            <p data-reveal>
+            <p className="intro" >
               RideVerdict is an independent motorcycle information site for riders, enthusiasts and buyers looking for reliable and easy to understand information before investing in their next motorcycle. We love motorcycles and are dedicated to making your bike buying experience simple by providing in-depth comparisons, honest reviews and useful insights.
             </p>
-            <p data-reveal style={{ marginBottom: 0 }}>
+            <p className="intro" style={{ marginBottom: 0 }}>
               We want to build a platform where any rider can easily find the information they need, to make an informed decision on the right motorcycle for their lifestyle, budget and riding needs.
             </p>
           </div>
@@ -73,14 +73,14 @@ export default function About() {
         <div className="container">
           <div className="section-head">
             <div>
-              <p className="eyebrow" data-reveal>What RideVerdict does</p>
-              <h2 className="h2" data-lines>
+              <p className="eyebrow intro">What RideVerdict does</p>
+              <h2 className="h2 intro">
                 <span className="line"><span>Everything you need</span></span>
                 <span className="line"><span>before you <em className="hl">buy.</em></span></span>
               </h2>
             </div>
           </div>
-          <p className="lead" data-reveal style={{ marginBottom: 40 }}>
+          <p className="lead intro" style={{ marginBottom: 40 }}>
             We have a lot of motorbike content here at RideVerdict to help our readers make better decisions. We offer the following content:
           </p>
           <div className="tool-grid" data-stagger>
@@ -98,17 +98,17 @@ export default function About() {
       {/* MISSION */}
       <section className="section">
         <div className="container">
-          <p className="eyebrow" data-reveal>Our mission</p>
-          <h2 className="display" data-lines style={{ maxWidth: 1000 }}>
+          <p className="eyebrow intro">Our mission</p>
+          <h2 className="display intro"  style={{ maxWidth: 1000 }}>
             <span className="line"><span>To help riders</span></span>
             <span className="line"><span><em className="hl">compare, review,</em></span></span>
             <span className="line"><span>and decide with confidence.</span></span>
           </h2>
           <div className="split" style={{ marginTop: 'clamp(40px,6vw,72px)', alignItems: 'start' }}>
-            <p data-reveal style={{ margin: 0 }}>
+            <p className="intro"  style={{ margin: 0 }}>
               We believe purchasing a motorcycle is an important decision that deserves accurate information and unbiased guidance. Our aim is to provide valuable content that empowers readers to choose the motorcycle that best fits their needs, whether for daily commuting, long-distance touring, performance riding, or weekend adventures.
             </p>
-            <p data-reveal data-delay=".15" style={{ margin: 0 }}>
+            <p dclassName="intro"  data-delay=".15" style={{ margin: 0 }}>
               By delivering clear, informative, and user-focused content, we strive to become one of India’s most trusted motorcycle resources.
             </p>
           </div>
@@ -120,8 +120,8 @@ export default function About() {
         <div className="container">
           <div className="section-head">
             <div>
-              <p className="eyebrow" data-reveal>Why trust RideVerdict?</p>
-              <h2 className="h2" data-lines>
+              <p className="eyebrow intro">Why trust RideVerdict?</p>
+              <h2 className="h2 intro" >
                 <span className="line"><span>Five reasons riders</span></span>
                 <span className="line"><span><em className="hl">stay with us.</em></span></span>
               </h2>
@@ -142,19 +142,19 @@ export default function About() {
       {/* JOIN THE RIDE */}
       <section className="section cta-band">
         <div className="container">
-          <p className="eyebrow" data-reveal>Join the ride</p>
-          <h2 className="display" data-lines>
+          <p className="eyebrow intro">Join the ride</p>
+          <h2 className="display intro">
             <span className="line"><span>Let’s ride</span></span>
             <span className="line"><span><em className="hl">together.</em></span></span>
           </h2>
-          <p className="lead" data-reveal data-delay=".25" style={{ margin: '28px auto 0' }}>
+          <p className="lead intro" data-delay=".25" style={{ margin: '28px auto 0' }}>
             Whether you’re comparing two motorcycles, researching your next purchase, or staying updated with the latest industry news, RideVerdict is here to guide you every step of the way. Thank you for visiting RideVerdict.
           </p>
-          <div className="hero-cta" data-reveal data-delay=".4">
+          <div className="hero-cta intro" data-delay=".4">
             <Link className="btn" href="/blog/">Browse all blogs <Arrow /></Link>
             <Link className="btn btn-ghost" href="/category/bike-comparisons/">Bike comparisons</Link>
           </div>
-          <p className="tag" data-reveal style={{ marginTop: 48 }}>RideVerdict · Compare. Review. Decide.</p>
+          <p className="tag intro" style={{ marginTop: 48 }}>RideVerdict · Compare. Review. Decide.</p>
         </div>
       </section>
     </>
