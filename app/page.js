@@ -117,10 +117,10 @@ export default function Home() {
           <div className="container">
             <div className="section-head">
               <div>
-                <p className="eyebrow" data-reveal>
+                <p className="eyebrow intro">
                   Latest
                 </p>
-                <h2 className="h2" data-lines>
+                <h2 className="h2 intro" >
                   <span className="line">
                     <span>
                       Fresh <em className="hl">stories</em>
@@ -162,10 +162,10 @@ export default function Home() {
         <div className="container">
           <div className="section-head">
             <div>
-              <p className="eyebrow" data-reveal>
+              <p className="eyebrow intro">
                 Explore
               </p>
-              <h2 className="h2" data-lines>
+              <h2 className="h2 intro" >
                 <span className="line">
                   <span>Find your</span>
                 </span>
@@ -203,10 +203,10 @@ export default function Home() {
         <div className="container">
           <div className="section-head">
             <div>
-              <p className="eyebrow" data-reveal>
+              <p className="eyebrow intro">
                 Free tools
               </p>
-              <h2 className="h2" data-lines>
+              <h2 className="h2 intro">
                 <span className="line">
                   <span>
                     Numbers, <em className="hl">simplified.</em>
@@ -232,10 +232,10 @@ export default function Home() {
       <section className="section alt">
         <div className="container split">
           <div>
-            <p className="eyebrow" data-reveal>
+            <p className="eyebrow intro">
               About us
             </p>
-            <h2 className="h2" data-lines>
+            <h2 className="h2 intro" >
               <span className="line">
                 <span>Built for riders</span>
               </span>
@@ -279,10 +279,10 @@ export default function Home() {
       {/* CTA */}
       <section className="section cta-band">
         <div className="container">
-          <p className="eyebrow" data-reveal>
+          <p className="eyebrow intro">
             Still deciding?
           </p>
-          <h2 className="display" data-lines>
+          <h2 className="display intro">
             <span className="line">
               <span>Let’s find your</span>
             </span>
