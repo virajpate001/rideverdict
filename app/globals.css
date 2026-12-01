@@ -570,6 +570,8 @@ html.menu-open {
 @media (max-width: 560px) {
   .pcard.sm {
     grid-template-columns: 1fr;
+    height: auto;
+        border-radius: 24px;
   }
   .pcard.sm .pcard-media {
     aspect-ratio: 16/10;
@@ -1285,3 +1287,15 @@ html.search-open{overflow:hidden}
 .mobile-menu li{opacity:0;transform:translateY(30px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
 .mobile-menu.open li{opacity:1;transform:none;transition-delay:calc(.25s + var(--i) * .05s)}
 @media(min-width:1101px){.mobile-menu{display:none}}
+
+
+
+@media (max-width: 768px) {
+.article-layout{
+     justify-content: flex-start;
+    align-items: unset;
+    gap: clamp(40px, 6vw, 96px);
+    display: flex;
+    flex-direction: column;
+}
+}
