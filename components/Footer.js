@@ -15,7 +15,10 @@ export default function Footer() {
             <li><Link href="/contact-us/">Contact Us</Link></li>
             <li><Link href="/privacy-policy/">Privacy Policy</Link></li>
             <li><Link href="/terms-conditions/">Terms &amp; Conditions</Link></li>
-            <li><Link href="/disclaimer/">Disclaimer</Link></li></ul></div>
+            <li><Link href="/disclaimer/">Disclaimer</Link></li>
+            <li><Link href="/editorial-policy/">Editorial Policy</Link></li>
+            </ul></div>
+            
           <div><h4>Categories</h4><ul>
             <li><Link href="/category/bike-comparisons/">Bike Comparisons</Link></li>
             <li><Link href="/category/bike-reviews/">Bike Reviews</Link></li>

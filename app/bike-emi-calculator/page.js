@@ -1,3 +1,5 @@
+// app/bike-emi-calculator/page.js
+
 import EmiCalculator from '@/components/calculators/EmiCalculator';
 import PageHero from '@/components/PageHero';
 
@@ -6,6 +8,8 @@ export const metadata = {
   description: 'Calculate your monthly bike loan EMI, total interest and total payable amount.',
   alternates: { canonical: '/bike-emi-calculator/' },
 };
+
+
 export default function Page() {
   return (
   <>

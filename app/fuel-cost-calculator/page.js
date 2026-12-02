@@ -1,3 +1,5 @@
+// app/fuel-cost-calculator/page.js
+
 import FuelCalculator from '@/components/calculators/FuelCalculator';
 import PageHero from '@/components/PageHero';
 export const metadata = {
@@ -5,6 +7,10 @@ export const metadata = {
   description: 'Estimate your bike fuel expenses instantly.',
   alternates: { canonical: '/fuel-cost-calculator/' },
 };
+
+
+
+
 export default function Page() {
   return (
   

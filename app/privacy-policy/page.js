@@ -1,11 +1,17 @@
 export const metadata = {
   title: "Privacy Policy",
+  description:
+    "Read RideVerdict's Privacy Policy to learn how we collect, use, and protect your information, including cookies, Google AdSense, analytics, and your data rights.",
   alternates: { canonical: "/privacy-policy/" },
 };
+
 export default function privacy() {
   return (
     <div className="container narrow page-top pad-b prose">
       <h1>Privacy Policy</h1>
+      <p>
+        <strong>Last updated: 01/11/2026</strong>
+      </p>
       <p>
         Welcome to RideVerdict (“we,” “our,” or “us”). Your privacy is important
         to us. This Privacy Policy explains how RideVerdict collects, uses, and
@@ -32,7 +38,6 @@ export default function privacy() {
       <ul>
         <li>Browser type</li>
         <li>Device information</li>
-        <li>Contact information</li>
         <li>IP address</li>
         <li>Pages visited</li>
         <li>Time spent on pages</li>
@@ -57,7 +62,7 @@ export default function privacy() {
         RideVerdict uses cookies to enhance user experience and improve website
         functionality.
       </p>
-      <h3>Non-Personal Information</h3>
+      <h3>Why We Use Cookies</h3>
       <ul>
         <li>Remember user preferences</li>
         <li>Analyze website traffic</li>
@@ -67,19 +72,13 @@ export default function privacy() {
       <p>You can choose to disable cookies through your browser settings.</p>
       <h2>Google AdSense</h2>
       <p>
-        We may display advertisements through Google AdSense and other
-        advertising partners.
-      </p>
-      <p>
-        Google may use cookies, including the DoubleClick Cookie, to serve ads
-        based on your previous visits to our website and other websites.
-      </p>
-      <p>
-        Users may opt out of personalized advertising by visiting Google’s Ad
-        Settings.
-      </p>
-      <p>
-        For more information, please visit Google’s Privacy &amp; Terms page.
+        Third-party vendors, including Google, use cookies to serve ads based on
+        a user's prior visits to this website or other websites. Google's use of
+        advertising cookies enables it and its partners to serve ads to you
+        based on your visit to our site and other sites on the Internet. You can
+        opt out of personalised advertising by visiting Google Ads Settings, or
+        opt out of some third-party vendors' use of personalised advertising by
+        visiting aboutads.info.
       </p>
       <h2>Third-Party Services</h2>
       <p>We may use third-party services such as:</p>
@@ -92,6 +91,15 @@ export default function privacy() {
       <p>
         These services may collect information according to their own privacy
         policies.
+      </p>
+      <p>
+        We use Google Analytics 4 (GA4) to understand how visitors use our site.
+        GA4 collects data such as pages visited, time on site, approximate
+        location, device and browser information, and referral sources. This
+        data is used in aggregate to improve our content and user experience.
+        You can learn more about how Google handles data at Google's Privacy
+        &amp; Terms page, and you can opt out of analytics tracking using
+        Google's opt-out tools or your browser settings.
       </p>
       <p>
         We are not responsible for the privacy practices of third-party
@@ -107,6 +115,14 @@ export default function privacy() {
         Affiliate relationships do not influence our editorial opinions,
         reviews, or recommendations.
       </p>
+      <p>
+        Some affiliate links may use tracking cookies to attribute purchases to
+        our site. These cookies are set by the relevant affiliate networks or
+        merchants and are governed by their own privacy and cookie policies.
+        They typically expire according to the affiliate program's terms. You
+        can block or delete these cookies through your browser settings, though
+        doing so may affect how commissions are attributed.
+      </p>
       <h2>Data Security</h2>
       <p>
         We implement reasonable security measures to protect your information
@@ -115,6 +131,24 @@ export default function privacy() {
       <p>
         However, no internet transmission or storage system can be guaranteed to
         be completely secure.
+      </p>
+      <h2>Data Retention and Your Rights</h2>
+      <p>
+        Information submitted through our contact forms (such as your name,
+        email address, and message) is retained only for as long as necessary to
+        respond to your inquiry and for a reasonable period afterward for
+        record-keeping and follow-up purposes. We typically retain this data for
+        up to 24 months, after which it is deleted or anonymized unless a longer
+        retention period is required by law.
+      </p>
+      <p>
+        Under India's Digital Personal Data Protection (DPDP) Act, you may have
+        the right to access, correct, or request deletion of your personal data.
+        To request deletion of data you have submitted through our contact
+        forms, email us at{" "}
+        <a href="mailto:info@rideverdict.in">info@rideverdict.in</a> with the
+        subject line “Data Deletion Request.” We will verify your request and
+        take appropriate action in accordance with applicable law.
       </p>
       <h2>External Links</h2>
       <p>
