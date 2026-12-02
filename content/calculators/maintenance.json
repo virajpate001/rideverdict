@@ -1,0 +1,46 @@
+{
+  "tool": "maintenance",
+  "slug": "bike-maintenance-cost-calculator",
+  "metaTitle": "Bike Maintenance Cost Calculator India",
+  "schemaName": "Bike Maintenance Cost Calculator India",
+  "schemaCategory": "UtilitiesApplication",
+  "description": "Free bike maintenance cost calculator for India. Estimate yearly servicing, tyre and chain-kit costs, plus your total running cost per kilometre.",
+  "heroTitle": "Maintenance",
+  "heroHighlight": "calculator.",
+  "heroText": "Estimate your yearly servicing, tyre and chain costs.",
+  "guides": ["REPLACE-WITH-GUIDE-3-SLUG"],
+  "content": [
+    { "type": "h2", "text": "How the maintenance cost calculator works" },
+    { "type": "p", "text": "Enter how far you ride in a year, how often you service the bike and what each service costs. Then add the price and expected life of the parts that wear out: tyres and the chain-sprocket kit. Finally, add a figure for other yearly costs such as insurance, the pollution check, brake pads and small repairs. The calculator spreads each cost across the kilometres you ride and shows your estimated yearly total and cost per kilometre." },
+    { "type": "h2", "text": "The maintenance cost formula" },
+    { "type": "html", "html": "<div class=\"callout\"><strong>Yearly cost</strong> =<br>(annual km ÷ service interval × cost per service)<br>+ (annual km ÷ tyre life × tyre set cost)<br>+ (annual km ÷ chain kit life × kit cost)<br>+ other yearly costs</div>" },
+    { "type": "p", "text": "Dividing the distance you ride by a part’s life tells you what share of it you use up in a year. Multiply that share by the part’s price and you get its yearly cost." },
+    { "type": "h2", "text": "Worked example with real numbers" },
+    { "type": "p", "text": "Suppose you ride 8,000 km a year. A service every 3,000 km costing ₹1,500 comes to 8,000 ÷ 3,000 × 1,500 = ₹4,000. A ₹6,000 tyre set that lasts 25,000 km costs ₹1,920 a year, and a ₹3,000 chain kit lasting 20,000 km costs ₹1,200. Add ₹2,000 for other items such as brake pads, a pollution check and minor repairs. The total is about **₹9,120 a year**, or roughly ₹1.14 per kilometre. Here is the same bike ridden much more:" },
+    { "type": "table", "headers": ["", "8,000 km a year", "15,000 km a year"], "rows": [
+      ["Servicing", "₹4,000", "₹7,500"],
+      ["Tyres", "₹1,920", "₹3,600"],
+      ["Chain kit", "₹1,200", "₹2,250"],
+      ["Other costs", "₹2,000", "₹2,000"],
+      ["Total per year", "₹9,120", "₹15,350"],
+      ["Cost per km", "₹1.14", "₹1.02"]
+    ] },
+    { "type": "p", "text": "The more you ride, the higher the yearly bill. But the cost per kilometre falls because the fixed costs are spread over more distance." },
+    { "type": "h2", "text": "Mistakes to avoid" },
+    { "type": "ul", "items": [
+      "**Assuming costs stay flat.** Maintenance usually rises as a bike ages, so budget more once the warranty ends.",
+      "**Forgetting insurance and renewals.** Add your insurance premium, pollution certificate and similar yearly items to “Other yearly costs”.",
+      "**Ignoring time-based services.** Many bikes need servicing by time as well as distance, so a low-mileage rider still pays for regular visits.",
+      "**Skipping small consumables.** Brake pads, cables, the spark plug, air filter and battery add up over a few years.",
+      "**Assuming every workshop charges the same.** Authorised service centres and local mechanics differ. Use real quotes for your bike.",
+      "**Mixing in fuel.** This tool covers upkeep only. Add fuel separately with the [Fuel Cost Calculator](/fuel-cost-calculator/)."
+    ] },
+    { "type": "p", "text": "Buying on finance? Add the monthly payment using the [Bike EMI Calculator](/bike-emi-calculator/) to see the full cost of ownership." },
+    { "type": "faq", "items": [
+      { "q": "How much does bike maintenance cost per year in India?", "a": "It depends on the model, how much you ride and where you service it. Commuter bikes usually cost the least to maintain, while premium and high-performance bikes with pricier parts and tyres cost noticeably more. Use your own workshop quotes in the calculator for a realistic figure." },
+      { "q": "How often should I service my bike?", "a": "Follow the owner’s manual. Most bikes are due for service after a set distance or a set time, whichever comes first, so enter the interval your manufacturer recommends." },
+      { "q": "How can I reduce maintenance costs?", "a": "Service on schedule, keep the chain clean and lubricated, maintain correct tyre pressure and fix small problems early before they become expensive repairs." },
+      { "q": "Does this include accident repairs?", "a": "No. It estimates routine upkeep. Add a buffer to “Other yearly costs” if you want to allow for unexpected repairs." }
+    ] }
+  ]
+}

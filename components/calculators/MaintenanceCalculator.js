@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Field, { inr } from '../Field';
+import { trackOnce } from '@/lib/analytics';
 
 export default function MaintenanceCalculator() {
   const [kmYear, setKmYear] = useState(8000);
@@ -19,7 +20,7 @@ export default function MaintenanceCalculator() {
   const yearly = services + tyres + chains + other;
 
   return (
-    <div className="calc">
+    <div className="calc" onInput={() => trackOnce('calculator_use', { tool: 'emi' })}>
       <div className="form">
         <Field label="Distance per year (km)" value={kmYear} onChange={setKmYear} step={500} />
         <Field label="Service interval (km)" value={interval} onChange={setIntervalKm} step={500} />

@@ -8,6 +8,7 @@ import MotionProvider from '@/components/MotionProvider';
 import Cursor from '@/components/Cursor';
 import site from '@/content/site.json';
 import Enhancements from '@/components/Enhancements';
+import { DEFAULT_OG } from '@/lib/utils';
 
 const sora = Sora({ subsets: ['latin'], variable: '--font-sora', display: 'swap' });
 const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope', display: 'swap' });
@@ -22,8 +23,13 @@ export const metadata = {
     template: '%s | RideVerdict',
   },
   description: site.description,
-  openGraph: { siteName: site.name, type: 'website', locale: 'en_IN' },
-  twitter: { card: 'summary_large_image' },
+  openGraph: {
+    siteName: site.name,
+    type: 'website',
+    locale: 'en_IN',
+    images: [{ url: DEFAULT_OG, width: 1200, height: 630, alt: 'RideVerdict: Compare. Review. Decide.' }],
+  },
+  twitter: { card: 'summary_large_image', images: [DEFAULT_OG] },
   alternates: { types: { 'application/rss+xml': '/feed.xml' } },
 };
 

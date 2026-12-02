@@ -1,20 +1,13 @@
-// app/bike-maintenance-cost-calculator/page.js
-
+import CalcPage from '@/components/CalcPage';
 import MaintenanceCalculator from '@/components/calculators/MaintenanceCalculator';
-import PageHero from '@/components/PageHero';
+import config from '@/content/calculators/maintenance.json';
 
 export const metadata = {
-  title: 'Bike Maintenance Cost Calculator',
-  description: 'Estimate your yearly bike maintenance expenses.',
-  alternates: { canonical: '/bike-maintenance-cost-calculator/' },
+  title: config.metaTitle,
+  description: config.description,
+  alternates: { canonical: `/${config.slug}/` },
 };
+
 export default function Page() {
-  return (
-    <>
-      <PageHero eyebrow="Free tool" lines={['Maintenance', <em key="c" className="hl">calculator.</em>]}>
-        Estimate your yearly bike maintenance expenses.
-      </PageHero>
-      <div className="container pad-b"><MaintenanceCalculator /></div>
-    </>
-  );
+  return <CalcPage config={config}><MaintenanceCalculator /></CalcPage>;
 }

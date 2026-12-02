@@ -1,0 +1,50 @@
+{
+  "tool": "emi",
+  "slug": "bike-emi-calculator",
+  "metaTitle": "Bike EMI Calculator India",
+  "schemaName": "Bike EMI Calculator India",
+  "schemaCategory": "FinanceApplication",
+  "description": "Free bike loan EMI calculator for India. Enter the on-road price, down payment, interest rate and tenure to see your monthly EMI, total interest and total payable.",
+  "heroTitle": "Bike EMI",
+  "heroHighlight": "calculator.",
+  "heroText": "Estimate your monthly payment before you visit the showroom.",
+  "guides": ["REPLACE-WITH-GUIDE-25-SLUG"],
+  "content": [
+    { "type": "h2", "text": "How the bike EMI calculator works" },
+    { "type": "p", "text": "Enter the bike’s on-road price, your down payment, the yearly interest rate and the loan tenure. The calculator subtracts the down payment to get your loan amount, converts the yearly rate into a monthly rate, and works out the fixed amount you pay every month. It also shows the total interest and the total you will repay, so you see the real cost of borrowing and not just the monthly figure." },
+    { "type": "p", "text": "Most banks and NBFCs in India use the **reducing-balance** method. Interest is charged each month only on the amount you still owe, so the interest part of every EMI shrinks while the principal part grows." },
+    { "type": "h2", "text": "The bike loan EMI formula" },
+    { "type": "html", "html": "<div class=\"callout\"><strong>EMI</strong> = P × r × (1 + r)<sup>n</sup> ÷ [(1 + r)<sup>n</sup> − 1]</div>" },
+    { "type": "ul", "items": [
+      "**P** is the loan amount: on-road price minus down payment.",
+      "**r** is the monthly interest rate: yearly rate ÷ 12 ÷ 100.",
+      "**n** is the number of monthly instalments: years × 12."
+    ] },
+    { "type": "p", "text": "Total payable is EMI × n, and total interest is total payable minus the loan amount." },
+    { "type": "h2", "text": "Worked example with real numbers" },
+    { "type": "p", "text": "Say a bike costs ₹2,00,000 on-road and you pay ₹40,000 upfront. Your loan amount is ₹1,60,000. At 9.5% a year, r = 0.095 ÷ 12 ≈ 0.00792. Over 3 years, n = 36. Putting these in the formula gives an EMI of about **₹5,125**. Here is how that compares with a 5-year loan at the same rate:" },
+    { "type": "table", "headers": ["", "3-year loan", "5-year loan"], "rows": [
+      ["Loan amount", "₹1,60,000", "₹1,60,000"],
+      ["Monthly EMI", "₹5,125", "₹3,360"],
+      ["Total interest", "₹24,500", "₹41,600"],
+      ["Total payable", "₹1,84,500", "₹2,01,600"]
+    ] },
+    { "type": "p", "text": "Stretching the loan to five years lowers the EMI by roughly ₹1,760 a month, but you pay about ₹17,000 more in interest. A lower EMI is not the same as a cheaper loan. Figures are rounded, and a lender’s own schedule may differ by a few rupees." },
+    { "type": "h2", "text": "Mistakes to avoid when taking a bike loan" },
+    { "type": "ul", "items": [
+      "**Looking only at the EMI.** A longer tenure feels easier each month but costs more overall. Compare total payable, not just the instalment.",
+      "**Mixing up flat and reducing rates.** A flat rate charges interest on the full original loan for the whole tenure, so it costs far more than the same number quoted as a reducing rate. Always ask which one the lender means.",
+      "**Forgetting the extras.** Processing fees, insurance, extended warranty and accessories are sometimes bundled into the loan. Ask for the all-in cost.",
+      "**Borrowing the maximum.** As a rough guide, keep your bike EMI to around 10–15% of your take-home pay so a surprise expense doesn’t strain you.",
+      "**Not comparing lenders.** Dealer-arranged finance, banks and NBFCs quote different rates and fees. Get at least two offers.",
+      "**Ignoring prepayment rules.** Check for part-payment or foreclosure charges before you sign."
+    ] },
+    { "type": "p", "text": "Planning the running costs too? Try the [Fuel Cost Calculator](/fuel-cost-calculator/) and the [Maintenance Cost Calculator](/bike-maintenance-cost-calculator/)." },
+    { "type": "faq", "items": [
+      { "q": "Is this the same formula banks use?", "a": "Yes, it is the standard reducing-balance EMI formula. Your lender’s figure can differ slightly because of rounding, processing fees or insurance added to the loan." },
+      { "q": "What is a good interest rate for a bike loan?", "a": "Rates vary by lender, your credit score and the bike you choose, so there is no single good number. Compare offers from banks, NBFCs and the dealer, and ask for the reducing-balance rate." },
+      { "q": "Does the EMI include insurance and registration?", "a": "Only if those costs are added to the loan amount. If you finance the on-road price, enter that price. If you pay them separately, enter the ex-showroom price instead." },
+      { "q": "Can I pay off the loan early?", "a": "Many lenders allow part-payment or foreclosure, sometimes with a charge. Paying early reduces the interest you pay, so read the terms before signing." }
+    ] }
+  ]
+}

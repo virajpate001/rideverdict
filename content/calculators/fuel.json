@@ -1,0 +1,44 @@
+{
+  "tool": "fuel",
+  "slug": "fuel-cost-calculator",
+  "metaTitle": "Bike Fuel Cost Calculator India",
+  "schemaName": "Bike Fuel Cost Calculator India",
+  "schemaCategory": "UtilitiesApplication",
+  "description": "Free bike fuel cost calculator for India. Enter your monthly distance, mileage and petrol price to see your monthly and yearly fuel cost and the cost per kilometre.",
+  "heroTitle": "Fuel cost",
+  "heroHighlight": "calculator.",
+  "heroText": "Know exactly what every kilometre costs you.",
+  "guides": ["REPLACE-WITH-GUIDE-6-SLUG"],
+  "content": [
+    { "type": "h2", "text": "How the fuel cost calculator works" },
+    { "type": "p", "text": "Enter how far you ride each month, your bike’s mileage in km per litre and the petrol price at your local pump. The calculator tells you how many litres you will use, what that costs per month and per year, and how much every kilometre costs. It is a quick way to compare two bikes, or to see whether a more fuel-efficient model would pay for itself." },
+    { "type": "h2", "text": "The fuel cost formula" },
+    { "type": "html", "html": "<div class=\"callout\"><strong>Litres used</strong> = distance ÷ mileage<br><strong>Fuel cost</strong> = litres used × petrol price per litre<br><strong>Cost per km</strong> = petrol price ÷ mileage</div>" },
+    { "type": "p", "text": "Multiply the monthly fuel cost by 12 for the yearly figure. The cost per kilometre stays the same however far you ride, because it depends only on your mileage and the price of petrol." },
+    { "type": "h2", "text": "Worked example with real numbers" },
+    { "type": "p", "text": "Suppose you ride 1,000 km a month, your bike returns 40 km/l and petrol costs ₹105 a litre. You use 1,000 ÷ 40 = 25 litres, which costs 25 × ₹105 = **₹2,625 a month**, or ₹31,500 a year. That works out to about ₹2.63 per kilometre. Now compare a second bike that returns 30 km/l over the same distance:" },
+    { "type": "table", "headers": ["", "40 km/l bike", "30 km/l bike"], "rows": [
+      ["Litres per month", "25", "33.3"],
+      ["Monthly fuel cost", "₹2,625", "₹3,500"],
+      ["Yearly fuel cost", "₹31,500", "₹42,000"],
+      ["Cost per km", "₹2.63", "₹3.50"]
+    ] },
+    { "type": "p", "text": "A gap of just 10 km/l costs ₹10,500 more every year at this distance. That is useful to know when two bikes are close in price. Use your own pump price, since petrol rates differ by city and change over time." },
+    { "type": "h2", "text": "Mistakes to avoid" },
+    { "type": "ul", "items": [
+      "**Trusting the claimed mileage.** The figure in a brochure comes from controlled tests. Real-world mileage is usually lower, especially in stop-and-go city traffic. Use your own number when you can.",
+      "**Skipping a proper mileage check.** Fill the tank to the brim, reset the trip meter, ride 150–200 km, refill to the brim and divide the distance by the litres added.",
+      "**Assuming one number all year.** Mileage changes with riding style, speed, load, tyre pressure and how well the bike is serviced.",
+      "**Forgetting petrol price changes.** Recheck the pump price when you plan a yearly budget.",
+      "**Counting only your commute.** Add weekend rides and trips, or the monthly figure will come out too low.",
+      "**Treating fuel as the whole cost.** Servicing, tyres and insurance also add up, so look at the full picture."
+    ] },
+    { "type": "p", "text": "To budget the rest of your ownership costs, try the [Maintenance Cost Calculator](/bike-maintenance-cost-calculator/) and the [Bike EMI Calculator](/bike-emi-calculator/)." },
+    { "type": "faq", "items": [
+      { "q": "How do I find my bike’s real mileage?", "a": "Use the full-tank method: fill to the brim, reset the trip meter, ride 150–200 km, refill to the brim and divide the kilometres by the litres. Repeat it a few times and take the average." },
+      { "q": "What is a good mileage for a bike in India?", "a": "As a rough guide, commuter bikes of 100–125 cc often return around 50–70 km/l, 150–200 cc bikes roughly 35–50 km/l, and performance bikes of 300 cc and above typically 25–35 km/l. Real figures depend on the model and how you ride." },
+      { "q": "Does this work for scooters?", "a": "Yes, it works for any petrol two-wheeler, scooters included. Electric vehicles need a different calculation based on your electricity tariff." },
+      { "q": "Why does my mileage drop over time?", "a": "A worn chain, low tyre pressure, a dirty air filter, missed services and aggressive riding all reduce mileage. Regular maintenance usually brings it back up." }
+    ] }
+  ]
+}

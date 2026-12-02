@@ -1,22 +1,13 @@
-// app/bike-emi-calculator/page.js
-
+import CalcPage from '@/components/CalcPage';
 import EmiCalculator from '@/components/calculators/EmiCalculator';
-import PageHero from '@/components/PageHero';
+import config from '@/content/calculators/emi.json';
 
 export const metadata = {
-  title: 'Bike EMI Calculator India',
-  description: 'Calculate your monthly bike loan EMI, total interest and total payable amount.',
-  alternates: { canonical: '/bike-emi-calculator/' },
+  title: config.metaTitle,
+  description: config.description,
+  alternates: { canonical: `/${config.slug}/` },
 };
 
-
 export default function Page() {
-  return (
-  <>
-      <PageHero eyebrow="Free tool" lines={['Bike EMI', <em key="c" className="hl">calculator.</em>]}>
-        Estimate your monthly payment before you visit the showroom.
-      </PageHero>
-      <div className="container pad-b"><EmiCalculator /></div>
-    </>
-  );
+  return <CalcPage config={config}><EmiCalculator /></CalcPage>;
 }

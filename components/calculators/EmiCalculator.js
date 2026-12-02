@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Field, { inr } from '../Field';
+import { trackOnce } from '@/lib/analytics';
 
 export default function EmiCalculator() {
   const [price, setPrice] = useState(200000);
@@ -13,7 +14,7 @@ export default function EmiCalculator() {
   const total = emi * n;
 
   return (
-    <div className="calc">
+    <div className="calc" onInput={() => trackOnce('calculator_use', { tool: 'emi' })}>
       <div className="form">
         <Field label="Bike on-road price (₹)" value={price} onChange={setPrice} step={1000} />
         <Field label="Down payment (₹)" value={down} onChange={setDown} step={1000} />

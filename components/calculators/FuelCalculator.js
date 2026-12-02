@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Field, { inr } from '../Field';
+import { trackOnce } from '@/lib/analytics';
 
 export default function FuelCalculator() {
   const [km, setKm] = useState(1000);
@@ -9,7 +10,7 @@ export default function FuelCalculator() {
 
   const monthly = mileage ? (km / mileage) * price : 0;
   return (
-    <div className="calc">
+   <div className="calc" onInput={() => trackOnce('calculator_use', { tool: 'emi' })}>
       <div className="form">
         <Field label="Distance per month (km)" value={km} onChange={setKm} step={50} />
         <Field label="Mileage (km/l)" value={mileage} onChange={setMileage} />
