@@ -21,7 +21,7 @@
     "alt": "New rider with a 250cc motorcycle in India"
   },
   "featured": true,
-  "draft": false,
+  "draft": true,
   "content": [
     {
       "type": "p",

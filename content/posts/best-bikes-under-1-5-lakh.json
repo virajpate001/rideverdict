@@ -21,7 +21,7 @@
     "alt": "Popular motorcycles available under 1.5 lakh in India"
   },
   "featured": true,
-  "draft": false,
+  "draft": true,
   "content": [
     {
       "type": "p",
