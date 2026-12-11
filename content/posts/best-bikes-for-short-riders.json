@@ -21,7 +21,7 @@
     "alt": "Short rider with both feet on the ground on a low seat height motorcycle"
   },
   "featured": true,
-  "draft": false,
+  "draft": true,
   "content": [
     {
       "type": "p",
