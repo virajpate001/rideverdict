@@ -21,7 +21,7 @@
     "alt": "Popular 125cc motorcycles in India"
   },
   "featured": true,
-  "draft": true,
+  "draft": false,
   "content": [
     {
       "type": "p",
